@@ -1,0 +1,99 @@
+{
+ "family": "matched",
+ "structure": "B_fragmented",
+ "seed": 49,
+ "n": 30,
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "provenance": {
+  "python": "3.12.13",
+  "cplex": "22.2.0.0",
+  "cpu_count": 144,
+  "thread_caps": {
+   "OMP_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "DSFAP_CPLEX_THREADS": "1"
+  },
+  "revision": "4fe9a54572ad135289b3f03f7a93a159b7474531",
+  "runner_sha256": "642801a196821581a338864e844e2fd8a6f3bfeced379276a5c17146f677a97b",
+  "input_sha256": "025b418662334bf435a76bc0b269f27734b542c00216972218efb5f5eff49236"
+ },
+ "tables_s": 0.2517766742967069,
+ "shapley_s": 0.04848803021013737,
+ "lp_s": 0.026051579043269157,
+ "qp_s": 0.02161359996534884,
+ "separation_s": 0.0266288158018142,
+ "separation_cpu_s": 0.02638074200000018,
+ "dsfap_wall_s": 0.38157518091611564,
+ "dsfap_cpu_s": 0.38052480699999947,
+ "audit_s": 0.011848001275211573,
+ "comparison_wall_s": 0.716735492926091,
+ "comparison_cpu_s": 0.7143710580000001,
+ "fairest_core_wall_s": 0.11765595804899931,
+ "static_cos_wall_s": 0.15743792755529284,
+ "comparison_errors": {
+  "dsfap": {
+   "final_l2": 6.366462912410498e-12,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 1.3766765505351941e-14,
+   "n_cons_violations": 0
+  },
+  "shapley_only": {
+   "final_l2": 0.0,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 0.0,
+   "n_cons_violations": 0
+  },
+  "fairest_core": {
+   "final_l2": 4.547473508864641e-13,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 0.0,
+   "n_cons_violations": 0
+  },
+  "static_cos": {
+   "final_l2": 4.547473508864641e-13,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 0.0,
+   "n_cons_violations": 0
+  },
+  "online_mc": {
+   "final_l2": 0.0,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 0.0,
+   "n_cons_violations": 0
+  }
+ },
+ "parity_ok": true,
+ "differences": []
+}

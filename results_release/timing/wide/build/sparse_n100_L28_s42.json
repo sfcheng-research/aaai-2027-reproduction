@@ -1,0 +1,68 @@
+{
+ "inst": "sparse_n100_L28_s42",
+ "n": 100,
+ "seed": 42,
+ "scenario": {
+  "n": 100,
+  "n_lanes": 7,
+  "max_lane": 28,
+  "avg_lane": 26.29,
+  "precompute_subsets": 1610678272
+ },
+ "build": {
+  "workers": 96,
+  "chunk": 65536,
+  "entries": 1610678272,
+  "per_lane": {
+   "L0": 268435456,
+   "L1": 268435456,
+   "L2": 268435456,
+   "L3": 268435456,
+   "L4": 268435456,
+   "L5": 268435456,
+   "L6": 65536
+  },
+  "wall_s": 8749.819877801463,
+  "children_cpu_s": 818854.972615
+ },
+ "parent_wall_s": 8763.833113856614,
+ "parent_cpu_s": 83.506632702,
+ "save_s": 10.97639636322856,
+ "peak_rss_mb": 12589.28125,
+ "rss_div": 1024,
+ "host_start": {
+  "platform": "Linux-4.18.0-553.146.1.el8_10.x86_64-x86_64-with-glibc2.28",
+  "cpu_count": 144,
+  "loadavg": [
+   0.29,
+   0.34,
+   0.49
+  ],
+  "python": "3.12.13",
+  "env": {
+   "DSFAP_CPLEX_THREADS": "1",
+   "OMP_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1"
+  },
+  "time": "2026-10-27T17:26:57"
+ },
+ "host_end": {
+  "platform": "Linux-4.18.0-553.146.1.el8_10.x86_64-x86_64-with-glibc2.28",
+  "cpu_count": 144,
+  "loadavg": [
+   38.01,
+   79.31,
+   89.74
+  ],
+  "python": "3.12.13",
+  "env": {
+   "DSFAP_CPLEX_THREADS": "1",
+   "OMP_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1"
+  },
+  "time": "2026-10-27T19:53:01"
+ },
+ "timestamp": "2026-10-27T19:53:01.053948"
+}

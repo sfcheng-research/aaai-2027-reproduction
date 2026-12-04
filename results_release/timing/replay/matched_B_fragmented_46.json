@@ -1,0 +1,99 @@
+{
+ "family": "matched",
+ "structure": "B_fragmented",
+ "seed": 46,
+ "n": 30,
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "provenance": {
+  "python": "3.12.13",
+  "cplex": "22.2.0.0",
+  "cpu_count": 144,
+  "thread_caps": {
+   "OMP_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "DSFAP_CPLEX_THREADS": "1"
+  },
+  "revision": "4fe9a54572ad135289b3f03f7a93a159b7474531",
+  "runner_sha256": "642801a196821581a338864e844e2fd8a6f3bfeced379276a5c17146f677a97b",
+  "input_sha256": "025b418662334bf435a76bc0b269f27734b542c00216972218efb5f5eff49236"
+ },
+ "tables_s": 0.22867775964550674,
+ "shapley_s": 0.048825625563040376,
+ "lp_s": 0.02797481184825301,
+ "qp_s": 0.03911850810982287,
+ "separation_s": 0.026748079108074307,
+ "separation_cpu_s": 0.026507763000000212,
+ "dsfap_wall_s": 0.3788461338263005,
+ "dsfap_cpu_s": 0.37783386999999985,
+ "audit_s": 0.01185467978939414,
+ "comparison_wall_s": 0.6389820638578385,
+ "comparison_cpu_s": 0.6369386610000001,
+ "fairest_core_wall_s": 0.08415612764656544,
+ "static_cos_wall_s": 0.11505939834751189,
+ "comparison_errors": {
+  "dsfap": {
+   "final_l2": 2.993147063534707e-09,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 2.0161650127192843e-13,
+   "n_cons_violations": 0
+  },
+  "shapley_only": {
+   "final_l2": 0.0,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 0.0,
+   "n_cons_violations": 0
+  },
+  "fairest_core": {
+   "final_l2": 7.275957614183426e-12,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 1.445061640735132e-14,
+   "n_cons_violations": 0
+  },
+  "static_cos": {
+   "final_l2": 7.275957614183426e-12,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 1.445061640735132e-14,
+   "n_cons_violations": 0
+  },
+  "online_mc": {
+   "final_l2": 0.0,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 0.0,
+   "n_cons_violations": 0
+  }
+ },
+ "parity_ok": true,
+ "differences": []
+}

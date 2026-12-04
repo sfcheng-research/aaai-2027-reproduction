@@ -1,0 +1,99 @@
+{
+ "family": "matched",
+ "structure": "A_top_heavy",
+ "seed": 58,
+ "n": 30,
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "provenance": {
+  "python": "3.12.13",
+  "cplex": "22.2.0.0",
+  "cpu_count": 144,
+  "thread_caps": {
+   "OMP_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "DSFAP_CPLEX_THREADS": "1"
+  },
+  "revision": "4fe9a54572ad135289b3f03f7a93a159b7474531",
+  "runner_sha256": "642801a196821581a338864e844e2fd8a6f3bfeced379276a5c17146f677a97b",
+  "input_sha256": "025b418662334bf435a76bc0b269f27734b542c00216972218efb5f5eff49236"
+ },
+ "tables_s": 34.75114817544818,
+ "shapley_s": 2.361188815208152,
+ "lp_s": 0.03005139110609889,
+ "qp_s": 0.025600962806493044,
+ "separation_s": 0.1755903058219701,
+ "separation_cpu_s": 0.17469609400001218,
+ "dsfap_wall_s": 37.35161906527355,
+ "dsfap_cpu_s": 37.25648598100011,
+ "audit_s": 0.05057190917432308,
+ "comparison_wall_s": 41.63248385093175,
+ "comparison_cpu_s": 41.520056993999994,
+ "fairest_core_wall_s": 1.869946667458862,
+ "static_cos_wall_s": 2.1556315685156733,
+ "comparison_errors": {
+  "dsfap": {
+   "final_l2": 0.0,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 1.2101430968414206e-14,
+   "n_cons_violations": 0
+  },
+  "shapley_only": {
+   "final_l2": 0.0,
+   "max_stab_pct": 6.661338147750939e-16,
+   "final_subsidy_pct": 0.0,
+   "n_cons_violations": 0
+  },
+  "fairest_core": {
+   "final_l2": 3.9108272176235914e-11,
+   "max_stab_pct": 1.7763568394002505e-15,
+   "final_subsidy_pct": 1.2046549213811021e-14,
+   "n_cons_violations": 0
+  },
+  "static_cos": {
+   "final_l2": 3.9108272176235914e-11,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 1.2046549213811021e-14,
+   "n_cons_violations": 0
+  },
+  "online_mc": {
+   "final_l2": 1.0913936421275139e-11,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 0.0,
+   "n_cons_violations": 0
+  }
+ },
+ "parity_ok": true,
+ "differences": []
+}

@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering \small
+\caption{Measured final-step min-fill induced width $w_\pi$ (the quantity the oracle
+actually pays, and an upper bound on the treewidth $\mathrm{tw}$) against
+busiest-lane occupancy $L=\max_\ell|F_\ell|$, by experimental family. Lane
+membership is fixed by the structure, so the widths are seed-independent;
+Remark~\ref{rem:widths} reads off how tight they are.}
+\label{tab:tw}
+\begin{tabular}{lccc}
+\toprule
+Family & $n$ & $L$ & $w_\pi$ \\
+\midrule
+Concentrated (15 lanes) & 30 & 15 & 14 \\
+                        & 40 & 17 & 17 \\
+Fragmented (15 lanes)   & 30 & 10 & 9  \\
+                        & 40 & 12 & 11 \\
+Homogeneous (3 hubs)    & 30 & 21 & 21 \\
+                        & 40 & 28 & 29 \\
+\midrule
+Sparse gen.\ ($L\!\le\!10$)  & 40  & 10 & 9 \\
+                             & 160 & 10 & 9 \\
+                             & 320 & 10 & 9 \\
+                             & $1{,}280$ & 10 & 9 \\
+Sparse gen.\ ($L\!\le\!28$) & 100 & 28 & 27 \\
+                             & 300 & 28 & 27 \\
+Dense gen.\ (4 hubs)         & 40 & 20 & 29 \\
+                             & 60 & 30 & 44 \\
+\bottomrule
+\end{tabular}
+\end{table}

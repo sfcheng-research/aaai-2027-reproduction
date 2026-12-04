@@ -1,0 +1,2830 @@
+{
+  "experiment": "exp11_ffd_audit",
+  "n_forwarders": 30,
+  "timestamp": "2026-07-29T00:37:58",
+  "total_wall_s": 332.29183077812195,
+  "config": {
+    "plan": {
+      "B_fragmented": {
+        "seeds": [
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51
+        ],
+        "sample": null
+      },
+      "A_top_heavy": {
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "sample": null
+      },
+      "C_homogeneous": {
+        "seeds": [
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51
+        ],
+        "sample": 3000
+      }
+    },
+    "subadd_pairs": 3000,
+    "cplex_threads": 2
+  },
+  "positive_control": {
+    "passed": true,
+    "n_brute_checked": 400,
+    "arcflow_vs_brute_mismatches": [],
+    "ffd_suboptimal_witnesses": [
+      {
+        "sizes": [
+          27,
+          12,
+          18,
+          8,
+          13,
+          7,
+          15,
+          10,
+          12,
+          8,
+          14
+        ],
+        "ffd": 6,
+        "arcflow": 5,
+        "brute": 5
+      },
+      {
+        "sizes": [
+          12,
+          13,
+          4,
+          5,
+          16,
+          19,
+          10,
+          11
+        ],
+        "ffd": 4,
+        "arcflow": 3,
+        "brute": 3
+      },
+      {
+        "sizes": [
+          28,
+          15,
+          10,
+          14,
+          5,
+          11,
+          5,
+          21,
+          6,
+          23,
+          6
+        ],
+        "ffd": 6,
+        "arcflow": 5,
+        "brute": 5
+      }
+    ],
+    "n_l2_checked": 400,
+    "l2_above_optimum": 0
+  },
+  "aggregates": {
+    "B_fragmented": {
+      "label": "Fragmented (5/15/80)",
+      "exhaustive": true,
+      "lane_cost_gap_pct_max": 22.510429892980227,
+      "grand_cost_gap_pct_max": 0.22525790802601295,
+      "coalition_gap_pct_max": 10.590544461512204,
+      "n_coalitions_sampled": 200000,
+      "shapley_gap_pct_max": 3.14362397178144,
+      "subadditivity_viol_pct_max": 0.0,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 4838,
+      "n_l2_pruned": 19722,
+      "n_seeds": 10,
+      "canaries_ok": true
+    },
+    "A_top_heavy": {
+      "label": "Concentrated (25/25/50)",
+      "exhaustive": true,
+      "lane_cost_gap_pct_max": 8.40801806116166,
+      "grand_cost_gap_pct_max": 0.13676064123825318,
+      "coalition_gap_pct_max": 1.1405818855103858,
+      "n_coalitions_sampled": 60000,
+      "shapley_gap_pct_max": 2.8692901147420975,
+      "subadditivity_viol_pct_max": 0.0,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 75602,
+      "n_l2_pruned": 127438,
+      "n_seeds": 3,
+      "canaries_ok": true
+    },
+    "C_homogeneous": {
+      "label": "Homogeneous (15/35/50)",
+      "exhaustive": false,
+      "lane_cost_gap_pct_max": 4.7247929858743305,
+      "grand_cost_gap_pct_max": 0.20683121560346263,
+      "coalition_gap_pct_max": null,
+      "n_coalitions_sampled": 0,
+      "shapley_gap_pct_max": null,
+      "subadditivity_viol_pct_max": 0.0,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 32395,
+      "n_l2_pruned": 57635,
+      "n_seeds": 10,
+      "canaries_ok": true
+    }
+  },
+  "per_cell": [
+    {
+      "structure": "B_fragmented",
+      "label": "Fragmented (5/15/80)",
+      "seed": 42,
+      "wall_s": 9.071157932281494,
+      "lane_cost_gap_pct_max": 7.142857142857143,
+      "lane_cost_gap_worst_at": {
+        "lane": "SGN-SOU",
+        "size": 2
+      },
+      "grand_cost_gap_pct": 0.22525790802601295,
+      "coalition_gap_pct_max": 1.0591535144639344,
+      "coalition_gap_pct_mean": 0.051180821780780685,
+      "n_coalitions_sampled": 20000,
+      "shapley_gap_pct_max": 2.0612085784930367,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": true,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 408,
+      "n_l2_pruned": 2048,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "BKK-DAR",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "CEB-AKL",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "CMB-MRS",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "DAC-PIR",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HAN-GDN",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HKG-FRA",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 512
+          }
+        },
+        {
+          "lane": "MNL-SYD",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "NGB-GUA",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "PVG-DXB",
+          "n_members": 10,
+          "exhaustive": true,
+          "n_subsets": 1024,
+          "bin_excess": {
+            "0": 1008,
+            "1": 16
+          }
+        },
+        {
+          "lane": "RGN-GOT",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "SGN-SOU",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 15,
+            "1": 1
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 8,
+          "exhaustive": true,
+          "n_subsets": 256,
+          "bin_excess": {
+            "0": 252,
+            "1": 4
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 480,
+            "1": 32
+          }
+        },
+        {
+          "lane": "SUB-JED",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "TPE-HAM",
+          "n_members": 6,
+          "exhaustive": true,
+          "n_subsets": 64,
+          "bin_excess": {
+            "0": 64
+          }
+        }
+      ]
+    },
+    {
+      "structure": "B_fragmented",
+      "label": "Fragmented (5/15/80)",
+      "seed": 43,
+      "wall_s": 8.953548669815063,
+      "lane_cost_gap_pct_max": 7.479892761394102,
+      "lane_cost_gap_worst_at": {
+        "lane": "SIN-LAX",
+        "size": 3
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": 1.7060845823416315,
+      "coalition_gap_pct_mean": 0.06630908876602307,
+      "n_coalitions_sampled": 20000,
+      "shapley_gap_pct_max": 1.0486142072891533,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": true,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 376,
+      "n_l2_pruned": 2080,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "BKK-DAR",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "CEB-AKL",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "CMB-MRS",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "DAC-PIR",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HAN-GDN",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HKG-FRA",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 508,
+            "1": 4
+          }
+        },
+        {
+          "lane": "MNL-SYD",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "NGB-GUA",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "PVG-DXB",
+          "n_members": 10,
+          "exhaustive": true,
+          "n_subsets": 1024,
+          "bin_excess": {
+            "0": 963,
+            "1": 61
+          }
+        },
+        {
+          "lane": "RGN-GOT",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "SGN-SOU",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 8,
+          "exhaustive": true,
+          "n_subsets": 256,
+          "bin_excess": {
+            "0": 247,
+            "1": 9
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 467,
+            "1": 45
+          }
+        },
+        {
+          "lane": "SUB-JED",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "TPE-HAM",
+          "n_members": 6,
+          "exhaustive": true,
+          "n_subsets": 64,
+          "bin_excess": {
+            "0": 64
+          }
+        }
+      ]
+    },
+    {
+      "structure": "B_fragmented",
+      "label": "Fragmented (5/15/80)",
+      "seed": 44,
+      "wall_s": 11.401140928268433,
+      "lane_cost_gap_pct_max": 5.766829924133295,
+      "lane_cost_gap_worst_at": {
+        "lane": "PVG-DXB",
+        "size": 3
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": 1.3923059057861193,
+      "coalition_gap_pct_mean": 0.06864520240673833,
+      "n_coalitions_sampled": 20000,
+      "shapley_gap_pct_max": 1.2437280003659472,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": true,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 572,
+      "n_l2_pruned": 1884,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "BKK-DAR",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "CEB-AKL",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "CMB-MRS",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "DAC-PIR",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HAN-GDN",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HKG-FRA",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 494,
+            "1": 18
+          }
+        },
+        {
+          "lane": "MNL-SYD",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "NGB-GUA",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "PVG-DXB",
+          "n_members": 10,
+          "exhaustive": true,
+          "n_subsets": 1024,
+          "bin_excess": {
+            "0": 913,
+            "1": 111
+          }
+        },
+        {
+          "lane": "RGN-GOT",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "SGN-SOU",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 8,
+          "exhaustive": true,
+          "n_subsets": 256,
+          "bin_excess": {
+            "0": 253,
+            "1": 3
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 489,
+            "1": 23
+          }
+        },
+        {
+          "lane": "SUB-JED",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "TPE-HAM",
+          "n_members": 6,
+          "exhaustive": true,
+          "n_subsets": 64,
+          "bin_excess": {
+            "0": 63,
+            "1": 1
+          }
+        }
+      ]
+    },
+    {
+      "structure": "B_fragmented",
+      "label": "Fragmented (5/15/80)",
+      "seed": 45,
+      "wall_s": 9.574823141098022,
+      "lane_cost_gap_pct_max": 22.510429892980227,
+      "lane_cost_gap_worst_at": {
+        "lane": "SIN-LAX",
+        "size": 1
+      },
+      "grand_cost_gap_pct": 0.14008709763026578,
+      "coalition_gap_pct_max": 10.590544461512204,
+      "coalition_gap_pct_mean": 0.07151207114203643,
+      "n_coalitions_sampled": 20000,
+      "shapley_gap_pct_max": 3.14362397178144,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": true,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 421,
+      "n_l2_pruned": 2035,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "BKK-DAR",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 15,
+            "1": 1
+          }
+        },
+        {
+          "lane": "CEB-AKL",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "CMB-MRS",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "DAC-PIR",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HAN-GDN",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HKG-FRA",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 510,
+            "1": 2
+          }
+        },
+        {
+          "lane": "MNL-SYD",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "NGB-GUA",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "PVG-DXB",
+          "n_members": 10,
+          "exhaustive": true,
+          "n_subsets": 1024,
+          "bin_excess": {
+            "0": 1003,
+            "1": 21
+          }
+        },
+        {
+          "lane": "RGN-GOT",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "SGN-SOU",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 8,
+          "exhaustive": true,
+          "n_subsets": 256,
+          "bin_excess": {
+            "0": 250,
+            "1": 6
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 466,
+            "1": 46
+          }
+        },
+        {
+          "lane": "SUB-JED",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "TPE-HAM",
+          "n_members": 6,
+          "exhaustive": true,
+          "n_subsets": 64,
+          "bin_excess": {
+            "0": 63,
+            "1": 1
+          }
+        }
+      ]
+    },
+    {
+      "structure": "B_fragmented",
+      "label": "Fragmented (5/15/80)",
+      "seed": 46,
+      "wall_s": 12.396617889404297,
+      "lane_cost_gap_pct_max": 5.438161748141473,
+      "lane_cost_gap_worst_at": {
+        "lane": "SIN-LAX",
+        "size": 3
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": 1.3790406949097018,
+      "coalition_gap_pct_mean": 0.11313595958972168,
+      "n_coalitions_sampled": 20000,
+      "shapley_gap_pct_max": 1.5066448353890853,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": true,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 722,
+      "n_l2_pruned": 1734,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "BKK-DAR",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "CEB-AKL",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "CMB-MRS",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "DAC-PIR",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HAN-GDN",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HKG-FRA",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 486,
+            "1": 26
+          }
+        },
+        {
+          "lane": "MNL-SYD",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "NGB-GUA",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "PVG-DXB",
+          "n_members": 10,
+          "exhaustive": true,
+          "n_subsets": 1024,
+          "bin_excess": {
+            "0": 875,
+            "1": 149
+          }
+        },
+        {
+          "lane": "RGN-GOT",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "SGN-SOU",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 8,
+          "exhaustive": true,
+          "n_subsets": 256,
+          "bin_excess": {
+            "0": 256
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 499,
+            "1": 13
+          }
+        },
+        {
+          "lane": "SUB-JED",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "TPE-HAM",
+          "n_members": 6,
+          "exhaustive": true,
+          "n_subsets": 64,
+          "bin_excess": {
+            "0": 57,
+            "1": 7
+          }
+        }
+      ]
+    },
+    {
+      "structure": "B_fragmented",
+      "label": "Fragmented (5/15/80)",
+      "seed": 47,
+      "wall_s": 7.454184055328369,
+      "lane_cost_gap_pct_max": 7.6923076923076925,
+      "lane_cost_gap_worst_at": {
+        "lane": "TPE-HAM",
+        "size": 2
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": 1.323830182832352,
+      "coalition_gap_pct_mean": 0.04248484369403404,
+      "n_coalitions_sampled": 20000,
+      "shapley_gap_pct_max": 0.6179616365301674,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": true,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 257,
+      "n_l2_pruned": 2199,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "BKK-DAR",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "CEB-AKL",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "CMB-MRS",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "DAC-PIR",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HAN-GDN",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HKG-FRA",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 512
+          }
+        },
+        {
+          "lane": "MNL-SYD",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "NGB-GUA",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "PVG-DXB",
+          "n_members": 10,
+          "exhaustive": true,
+          "n_subsets": 1024,
+          "bin_excess": {
+            "0": 1020,
+            "1": 4
+          }
+        },
+        {
+          "lane": "RGN-GOT",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "SGN-SOU",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 8,
+          "exhaustive": true,
+          "n_subsets": 256,
+          "bin_excess": {
+            "0": 245,
+            "1": 11
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 488,
+            "1": 24
+          }
+        },
+        {
+          "lane": "SUB-JED",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "TPE-HAM",
+          "n_members": 6,
+          "exhaustive": true,
+          "n_subsets": 64,
+          "bin_excess": {
+            "0": 62,
+            "1": 2
+          }
+        }
+      ]
+    },
+    {
+      "structure": "B_fragmented",
+      "label": "Fragmented (5/15/80)",
+      "seed": 48,
+      "wall_s": 10.50908875465393,
+      "lane_cost_gap_pct_max": 7.85137112680537,
+      "lane_cost_gap_worst_at": {
+        "lane": "PVG-DXB",
+        "size": 2
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": 1.3000969278098529,
+      "coalition_gap_pct_mean": 0.027903841405345423,
+      "n_coalitions_sampled": 20000,
+      "shapley_gap_pct_max": 0.9998954623888577,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": true,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 464,
+      "n_l2_pruned": 1992,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "BKK-DAR",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "CEB-AKL",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "CMB-MRS",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "DAC-PIR",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HAN-GDN",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HKG-FRA",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 502,
+            "1": 10
+          }
+        },
+        {
+          "lane": "MNL-SYD",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "NGB-GUA",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "PVG-DXB",
+          "n_members": 10,
+          "exhaustive": true,
+          "n_subsets": 1024,
+          "bin_excess": {
+            "0": 1014,
+            "1": 10
+          }
+        },
+        {
+          "lane": "RGN-GOT",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "SGN-SOU",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 8,
+          "exhaustive": true,
+          "n_subsets": 256,
+          "bin_excess": {
+            "0": 242,
+            "1": 14
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 506,
+            "1": 6
+          }
+        },
+        {
+          "lane": "SUB-JED",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "TPE-HAM",
+          "n_members": 6,
+          "exhaustive": true,
+          "n_subsets": 64,
+          "bin_excess": {
+            "0": 64
+          }
+        }
+      ]
+    },
+    {
+      "structure": "B_fragmented",
+      "label": "Fragmented (5/15/80)",
+      "seed": 49,
+      "wall_s": 7.404367208480835,
+      "lane_cost_gap_pct_max": 16.666666666666668,
+      "lane_cost_gap_worst_at": {
+        "lane": "HKG-FRA",
+        "size": 1
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": 10.13881072969424,
+      "coalition_gap_pct_mean": 0.05086234287622055,
+      "n_coalitions_sampled": 20000,
+      "shapley_gap_pct_max": 2.8068858832614896,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": true,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 279,
+      "n_l2_pruned": 2177,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "BKK-DAR",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "CEB-AKL",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "CMB-MRS",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "DAC-PIR",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HAN-GDN",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HKG-FRA",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 497,
+            "1": 15
+          }
+        },
+        {
+          "lane": "MNL-SYD",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "NGB-GUA",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "PVG-DXB",
+          "n_members": 10,
+          "exhaustive": true,
+          "n_subsets": 1024,
+          "bin_excess": {
+            "0": 1023,
+            "1": 1
+          }
+        },
+        {
+          "lane": "RGN-GOT",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "SGN-SOU",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 14,
+            "1": 2
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 8,
+          "exhaustive": true,
+          "n_subsets": 256,
+          "bin_excess": {
+            "0": 253,
+            "1": 3
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 512
+          }
+        },
+        {
+          "lane": "SUB-JED",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "TPE-HAM",
+          "n_members": 6,
+          "exhaustive": true,
+          "n_subsets": 64,
+          "bin_excess": {
+            "0": 64
+          }
+        }
+      ]
+    },
+    {
+      "structure": "B_fragmented",
+      "label": "Fragmented (5/15/80)",
+      "seed": 50,
+      "wall_s": 13.399049043655396,
+      "lane_cost_gap_pct_max": 13.667778836987607,
+      "lane_cost_gap_worst_at": {
+        "lane": "PVG-DXB",
+        "size": 2
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": 2.0354351135948012,
+      "coalition_gap_pct_mean": 0.06357557388243017,
+      "n_coalitions_sampled": 20000,
+      "shapley_gap_pct_max": 0.5480971180767076,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": true,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 769,
+      "n_l2_pruned": 1687,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "BKK-DAR",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "CEB-AKL",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "CMB-MRS",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "DAC-PIR",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HAN-GDN",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HKG-FRA",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 498,
+            "1": 14
+          }
+        },
+        {
+          "lane": "MNL-SYD",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "NGB-GUA",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "PVG-DXB",
+          "n_members": 10,
+          "exhaustive": true,
+          "n_subsets": 1024,
+          "bin_excess": {
+            "0": 989,
+            "1": 35
+          }
+        },
+        {
+          "lane": "RGN-GOT",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "SGN-SOU",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 8,
+          "exhaustive": true,
+          "n_subsets": 256,
+          "bin_excess": {
+            "0": 255,
+            "1": 1
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 461,
+            "1": 51
+          }
+        },
+        {
+          "lane": "SUB-JED",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "TPE-HAM",
+          "n_members": 6,
+          "exhaustive": true,
+          "n_subsets": 64,
+          "bin_excess": {
+            "0": 64
+          }
+        }
+      ]
+    },
+    {
+      "structure": "B_fragmented",
+      "label": "Fragmented (5/15/80)",
+      "seed": 51,
+      "wall_s": 11.404746055603027,
+      "lane_cost_gap_pct_max": 7.957500557247938,
+      "lane_cost_gap_worst_at": {
+        "lane": "HKG-FRA",
+        "size": 3
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": 1.4974364932971198,
+      "coalition_gap_pct_mean": 0.08430076309910585,
+      "n_coalitions_sampled": 20000,
+      "shapley_gap_pct_max": 1.8478280625977979,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": true,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 570,
+      "n_l2_pruned": 1886,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "BKK-DAR",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "CEB-AKL",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "CMB-MRS",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "DAC-PIR",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HAN-GDN",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HKG-FRA",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 507,
+            "1": 5
+          }
+        },
+        {
+          "lane": "MNL-SYD",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "NGB-GUA",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "PVG-DXB",
+          "n_members": 10,
+          "exhaustive": true,
+          "n_subsets": 1024,
+          "bin_excess": {
+            "0": 974,
+            "1": 50
+          }
+        },
+        {
+          "lane": "RGN-GOT",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "SGN-SOU",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 8,
+          "exhaustive": true,
+          "n_subsets": 256,
+          "bin_excess": {
+            "0": 245,
+            "1": 11
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 9,
+          "exhaustive": true,
+          "n_subsets": 512,
+          "bin_excess": {
+            "0": 509,
+            "1": 3
+          }
+        },
+        {
+          "lane": "SUB-JED",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "TPE-HAM",
+          "n_members": 6,
+          "exhaustive": true,
+          "n_subsets": 64,
+          "bin_excess": {
+            "0": 55,
+            "1": 9
+          }
+        }
+      ]
+    },
+    {
+      "structure": "A_top_heavy",
+      "label": "Concentrated (25/25/50)",
+      "seed": 42,
+      "wall_s": 324.65012192726135,
+      "lane_cost_gap_pct_max": 7.544729467557663,
+      "lane_cost_gap_worst_at": {
+        "lane": "PVG-DXB",
+        "size": 2
+      },
+      "grand_cost_gap_pct": 0.13676064123825318,
+      "coalition_gap_pct_max": 0.9351786601356269,
+      "coalition_gap_pct_mean": 0.05211488191445807,
+      "n_coalitions_sampled": 20000,
+      "shapley_gap_pct_max": 2.8692901147420975,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": true,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 33504,
+      "n_l2_pruned": 34176,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "BKK-DAR",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "CEB-AKL",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "CMB-MRS",
+          "n_members": 3,
+          "exhaustive": true,
+          "n_subsets": 8,
+          "bin_excess": {
+            "0": 7,
+            "1": 1
+          }
+        },
+        {
+          "lane": "DAC-PIR",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HAN-GDN",
+          "n_members": 3,
+          "exhaustive": true,
+          "n_subsets": 8,
+          "bin_excess": {
+            "0": 8
+          }
+        },
+        {
+          "lane": "HKG-FRA",
+          "n_members": 15,
+          "exhaustive": true,
+          "n_subsets": 32768,
+          "bin_excess": {
+            "0": 32518,
+            "1": 250
+          }
+        },
+        {
+          "lane": "MNL-SYD",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "NGB-GUA",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "PVG-DXB",
+          "n_members": 14,
+          "exhaustive": true,
+          "n_subsets": 16384,
+          "bin_excess": {
+            "0": 15755,
+            "1": 629
+          }
+        },
+        {
+          "lane": "RGN-GOT",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "SGN-SOU",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 13,
+          "exhaustive": true,
+          "n_subsets": 8192,
+          "bin_excess": {
+            "0": 6785,
+            "1": 1400,
+            "2": 7
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 13,
+          "exhaustive": true,
+          "n_subsets": 8192,
+          "bin_excess": {
+            "0": 7682,
+            "1": 510
+          }
+        },
+        {
+          "lane": "SUB-JED",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "TPE-HAM",
+          "n_members": 11,
+          "exhaustive": true,
+          "n_subsets": 2048,
+          "bin_excess": {
+            "0": 2044,
+            "1": 4
+          }
+        }
+      ]
+    },
+    {
+      "structure": "A_top_heavy",
+      "label": "Concentrated (25/25/50)",
+      "seed": 43,
+      "wall_s": 224.43662214279175,
+      "lane_cost_gap_pct_max": 8.40801806116166,
+      "lane_cost_gap_worst_at": {
+        "lane": "HKG-FRA",
+        "size": 2
+      },
+      "grand_cost_gap_pct": 0.07230885665415787,
+      "coalition_gap_pct_max": 1.1405818855103858,
+      "coalition_gap_pct_mean": 0.0591976763424971,
+      "n_coalitions_sampled": 20000,
+      "shapley_gap_pct_max": 1.3373584387173199,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": true,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 17019,
+      "n_l2_pruned": 50661,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "BKK-DAR",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "CEB-AKL",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "CMB-MRS",
+          "n_members": 3,
+          "exhaustive": true,
+          "n_subsets": 8,
+          "bin_excess": {
+            "0": 8
+          }
+        },
+        {
+          "lane": "DAC-PIR",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HAN-GDN",
+          "n_members": 3,
+          "exhaustive": true,
+          "n_subsets": 8,
+          "bin_excess": {
+            "0": 8
+          }
+        },
+        {
+          "lane": "HKG-FRA",
+          "n_members": 15,
+          "exhaustive": true,
+          "n_subsets": 32768,
+          "bin_excess": {
+            "0": 32674,
+            "1": 94
+          }
+        },
+        {
+          "lane": "MNL-SYD",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "NGB-GUA",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "PVG-DXB",
+          "n_members": 14,
+          "exhaustive": true,
+          "n_subsets": 16384,
+          "bin_excess": {
+            "0": 11077,
+            "1": 5224,
+            "2": 83
+          }
+        },
+        {
+          "lane": "RGN-GOT",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "SGN-SOU",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 13,
+          "exhaustive": true,
+          "n_subsets": 8192,
+          "bin_excess": {
+            "0": 7821,
+            "1": 371
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 13,
+          "exhaustive": true,
+          "n_subsets": 8192,
+          "bin_excess": {
+            "0": 7944,
+            "1": 248
+          }
+        },
+        {
+          "lane": "SUB-JED",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "TPE-HAM",
+          "n_members": 11,
+          "exhaustive": true,
+          "n_subsets": 2048,
+          "bin_excess": {
+            "0": 2034,
+            "1": 14
+          }
+        }
+      ]
+    },
+    {
+      "structure": "A_top_heavy",
+      "label": "Concentrated (25/25/50)",
+      "seed": 44,
+      "wall_s": 282.13918900489807,
+      "lane_cost_gap_pct_max": 5.0,
+      "lane_cost_gap_worst_at": {
+        "lane": "SHA-RTM",
+        "size": 1
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": 0.820481683869662,
+      "coalition_gap_pct_mean": 0.047518453189288955,
+      "n_coalitions_sampled": 20000,
+      "shapley_gap_pct_max": 1.0436193007116048,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": true,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 25079,
+      "n_l2_pruned": 42601,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "BKK-DAR",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "CEB-AKL",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "CMB-MRS",
+          "n_members": 3,
+          "exhaustive": true,
+          "n_subsets": 8,
+          "bin_excess": {
+            "0": 8
+          }
+        },
+        {
+          "lane": "DAC-PIR",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "HAN-GDN",
+          "n_members": 3,
+          "exhaustive": true,
+          "n_subsets": 8,
+          "bin_excess": {
+            "0": 8
+          }
+        },
+        {
+          "lane": "HKG-FRA",
+          "n_members": 15,
+          "exhaustive": true,
+          "n_subsets": 32768,
+          "bin_excess": {
+            "0": 29044,
+            "1": 3724
+          }
+        },
+        {
+          "lane": "MNL-SYD",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "NGB-GUA",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "PVG-DXB",
+          "n_members": 14,
+          "exhaustive": true,
+          "n_subsets": 16384,
+          "bin_excess": {
+            "0": 16314,
+            "1": 70
+          }
+        },
+        {
+          "lane": "RGN-GOT",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "SGN-SOU",
+          "n_members": 4,
+          "exhaustive": true,
+          "n_subsets": 16,
+          "bin_excess": {
+            "0": 16
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 13,
+          "exhaustive": true,
+          "n_subsets": 8192,
+          "bin_excess": {
+            "0": 7719,
+            "1": 473
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 13,
+          "exhaustive": true,
+          "n_subsets": 8192,
+          "bin_excess": {
+            "0": 6928,
+            "1": 1264
+          }
+        },
+        {
+          "lane": "SUB-JED",
+          "n_members": 2,
+          "exhaustive": true,
+          "n_subsets": 4,
+          "bin_excess": {
+            "0": 4
+          }
+        },
+        {
+          "lane": "TPE-HAM",
+          "n_members": 11,
+          "exhaustive": true,
+          "n_subsets": 2048,
+          "bin_excess": {
+            "0": 2045,
+            "1": 3
+          }
+        }
+      ]
+    },
+    {
+      "structure": "C_homogeneous",
+      "label": "Homogeneous (15/35/50)",
+      "seed": 42,
+      "wall_s": 48.949994802474976,
+      "lane_cost_gap_pct_max": 3.174347405736384,
+      "lane_cost_gap_worst_at": {
+        "lane": "SIN-LAX",
+        "size": 5
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": null,
+      "coalition_gap_pct_mean": null,
+      "n_coalitions_sampled": 0,
+      "shapley_gap_pct_max": null,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": false,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 2530,
+      "n_l2_pruned": 6473,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "HKG-FRA",
+          "n_members": 18,
+          "exhaustive": false,
+          "n_subsets": 2978,
+          "bin_excess": {
+            "0": 2907,
+            "1": 93
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 21,
+          "exhaustive": false,
+          "n_subsets": 2999,
+          "bin_excess": {
+            "0": 2948,
+            "1": 52
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 19,
+          "exhaustive": false,
+          "n_subsets": 2990,
+          "bin_excess": {
+            "0": 2931,
+            "1": 69
+          }
+        }
+      ]
+    },
+    {
+      "structure": "C_homogeneous",
+      "label": "Homogeneous (15/35/50)",
+      "seed": 43,
+      "wall_s": 66.70834612846375,
+      "lane_cost_gap_pct_max": 3.3695940567789866,
+      "lane_cost_gap_worst_at": {
+        "lane": "SIN-LAX",
+        "size": 6
+      },
+      "grand_cost_gap_pct": 0.20683121560346263,
+      "coalition_gap_pct_max": null,
+      "coalition_gap_pct_mean": null,
+      "n_coalitions_sampled": 0,
+      "shapley_gap_pct_max": null,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": false,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 4032,
+      "n_l2_pruned": 4971,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "HKG-FRA",
+          "n_members": 18,
+          "exhaustive": false,
+          "n_subsets": 2984,
+          "bin_excess": {
+            "0": 2867,
+            "1": 133
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 21,
+          "exhaustive": false,
+          "n_subsets": 2999,
+          "bin_excess": {
+            "0": 2496,
+            "1": 504
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 19,
+          "exhaustive": false,
+          "n_subsets": 2994,
+          "bin_excess": {
+            "0": 2756,
+            "1": 244
+          }
+        }
+      ]
+    },
+    {
+      "structure": "C_homogeneous",
+      "label": "Homogeneous (15/35/50)",
+      "seed": 44,
+      "wall_s": 48.96502232551575,
+      "lane_cost_gap_pct_max": 3.353715026866778,
+      "lane_cost_gap_worst_at": {
+        "lane": "SIN-LAX",
+        "size": 5
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": null,
+      "coalition_gap_pct_mean": null,
+      "n_coalitions_sampled": 0,
+      "shapley_gap_pct_max": null,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": false,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 2457,
+      "n_l2_pruned": 6546,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "HKG-FRA",
+          "n_members": 18,
+          "exhaustive": false,
+          "n_subsets": 2987,
+          "bin_excess": {
+            "0": 2838,
+            "1": 162
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 21,
+          "exhaustive": false,
+          "n_subsets": 3000,
+          "bin_excess": {
+            "0": 2896,
+            "1": 104
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 19,
+          "exhaustive": false,
+          "n_subsets": 2992,
+          "bin_excess": {
+            "0": 2503,
+            "1": 497
+          }
+        }
+      ]
+    },
+    {
+      "structure": "C_homogeneous",
+      "label": "Homogeneous (15/35/50)",
+      "seed": 45,
+      "wall_s": 53.367182970047,
+      "lane_cost_gap_pct_max": 4.015438283975358,
+      "lane_cost_gap_worst_at": {
+        "lane": "HKG-FRA",
+        "size": 5
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": null,
+      "coalition_gap_pct_mean": null,
+      "n_coalitions_sampled": 0,
+      "shapley_gap_pct_max": null,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": false,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 2815,
+      "n_l2_pruned": 6188,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "HKG-FRA",
+          "n_members": 18,
+          "exhaustive": false,
+          "n_subsets": 2985,
+          "bin_excess": {
+            "0": 2792,
+            "1": 208
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 21,
+          "exhaustive": false,
+          "n_subsets": 2999,
+          "bin_excess": {
+            "0": 2740,
+            "1": 260
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 19,
+          "exhaustive": false,
+          "n_subsets": 2992,
+          "bin_excess": {
+            "0": 2852,
+            "1": 148
+          }
+        }
+      ]
+    },
+    {
+      "structure": "C_homogeneous",
+      "label": "Homogeneous (15/35/50)",
+      "seed": 46,
+      "wall_s": 77.8093798160553,
+      "lane_cost_gap_pct_max": 4.615173924952068,
+      "lane_cost_gap_worst_at": {
+        "lane": "HKG-FRA",
+        "size": 3
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": null,
+      "coalition_gap_pct_mean": null,
+      "n_coalitions_sampled": 0,
+      "shapley_gap_pct_max": null,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": false,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 4872,
+      "n_l2_pruned": 4131,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "HKG-FRA",
+          "n_members": 18,
+          "exhaustive": false,
+          "n_subsets": 2980,
+          "bin_excess": {
+            "0": 2680,
+            "1": 320
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 21,
+          "exhaustive": false,
+          "n_subsets": 2998,
+          "bin_excess": {
+            "0": 2668,
+            "1": 332
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 19,
+          "exhaustive": false,
+          "n_subsets": 2988,
+          "bin_excess": {
+            "0": 2515,
+            "1": 485
+          }
+        }
+      ]
+    },
+    {
+      "structure": "C_homogeneous",
+      "label": "Homogeneous (15/35/50)",
+      "seed": 47,
+      "wall_s": 57.6556921005249,
+      "lane_cost_gap_pct_max": 3.88524243065848,
+      "lane_cost_gap_worst_at": {
+        "lane": "SIN-LAX",
+        "size": 5
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": null,
+      "coalition_gap_pct_mean": null,
+      "n_coalitions_sampled": 0,
+      "shapley_gap_pct_max": null,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": false,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 3225,
+      "n_l2_pruned": 5778,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "HKG-FRA",
+          "n_members": 18,
+          "exhaustive": false,
+          "n_subsets": 2977,
+          "bin_excess": {
+            "0": 2707,
+            "1": 293
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 21,
+          "exhaustive": false,
+          "n_subsets": 2999,
+          "bin_excess": {
+            "0": 2350,
+            "1": 649,
+            "2": 1
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 19,
+          "exhaustive": false,
+          "n_subsets": 2991,
+          "bin_excess": {
+            "0": 2952,
+            "1": 48
+          }
+        }
+      ]
+    },
+    {
+      "structure": "C_homogeneous",
+      "label": "Homogeneous (15/35/50)",
+      "seed": 48,
+      "wall_s": 44.25041198730469,
+      "lane_cost_gap_pct_max": 3.9580462410044404,
+      "lane_cost_gap_worst_at": {
+        "lane": "HKG-FRA",
+        "size": 4
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": null,
+      "coalition_gap_pct_mean": null,
+      "n_coalitions_sampled": 0,
+      "shapley_gap_pct_max": null,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": false,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 2367,
+      "n_l2_pruned": 6636,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "HKG-FRA",
+          "n_members": 18,
+          "exhaustive": false,
+          "n_subsets": 2983,
+          "bin_excess": {
+            "0": 2625,
+            "1": 375
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 21,
+          "exhaustive": false,
+          "n_subsets": 2999,
+          "bin_excess": {
+            "0": 2928,
+            "1": 72
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 19,
+          "exhaustive": false,
+          "n_subsets": 2990,
+          "bin_excess": {
+            "0": 2919,
+            "1": 81
+          }
+        }
+      ]
+    },
+    {
+      "structure": "C_homogeneous",
+      "label": "Homogeneous (15/35/50)",
+      "seed": 49,
+      "wall_s": 55.22751784324646,
+      "lane_cost_gap_pct_max": 2.8041248483511634,
+      "lane_cost_gap_worst_at": {
+        "lane": "SHA-RTM",
+        "size": 6
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": null,
+      "coalition_gap_pct_mean": null,
+      "n_coalitions_sampled": 0,
+      "shapley_gap_pct_max": null,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": false,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 3511,
+      "n_l2_pruned": 5492,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "HKG-FRA",
+          "n_members": 18,
+          "exhaustive": false,
+          "n_subsets": 2987,
+          "bin_excess": {
+            "0": 2960,
+            "1": 40
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 21,
+          "exhaustive": false,
+          "n_subsets": 2997,
+          "bin_excess": {
+            "0": 2736,
+            "1": 264
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 19,
+          "exhaustive": false,
+          "n_subsets": 2990,
+          "bin_excess": {
+            "0": 2486,
+            "1": 514
+          }
+        }
+      ]
+    },
+    {
+      "structure": "C_homogeneous",
+      "label": "Homogeneous (15/35/50)",
+      "seed": 50,
+      "wall_s": 48.829288959503174,
+      "lane_cost_gap_pct_max": 3.003640776699029,
+      "lane_cost_gap_worst_at": {
+        "lane": "SHA-RTM",
+        "size": 4
+      },
+      "grand_cost_gap_pct": 0.18495337633638187,
+      "coalition_gap_pct_max": null,
+      "coalition_gap_pct_mean": null,
+      "n_coalitions_sampled": 0,
+      "shapley_gap_pct_max": null,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": false,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 3054,
+      "n_l2_pruned": 5949,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "HKG-FRA",
+          "n_members": 18,
+          "exhaustive": false,
+          "n_subsets": 2985,
+          "bin_excess": {
+            "0": 2986,
+            "1": 14
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 21,
+          "exhaustive": false,
+          "n_subsets": 2999,
+          "bin_excess": {
+            "0": 2417,
+            "1": 583
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 19,
+          "exhaustive": false,
+          "n_subsets": 2990,
+          "bin_excess": {
+            "0": 2989,
+            "1": 11
+          }
+        }
+      ]
+    },
+    {
+      "structure": "C_homogeneous",
+      "label": "Homogeneous (15/35/50)",
+      "seed": 51,
+      "wall_s": 50.71392512321472,
+      "lane_cost_gap_pct_max": 4.7247929858743305,
+      "lane_cost_gap_worst_at": {
+        "lane": "HKG-FRA",
+        "size": 3
+      },
+      "grand_cost_gap_pct": 0.0,
+      "coalition_gap_pct_max": null,
+      "coalition_gap_pct_mean": null,
+      "n_coalitions_sampled": 0,
+      "shapley_gap_pct_max": null,
+      "subadditivity_viol_pct_max": 0.0,
+      "all_lanes_exhaustive": false,
+      "n_impossible_solves": 0,
+      "n_ilp_solves": 3532,
+      "n_l2_pruned": 5471,
+      "canaries_ok": true,
+      "lanes": [
+        {
+          "lane": "HKG-FRA",
+          "n_members": 18,
+          "exhaustive": false,
+          "n_subsets": 2985,
+          "bin_excess": {
+            "0": 2648,
+            "1": 352
+          }
+        },
+        {
+          "lane": "SHA-RTM",
+          "n_members": 21,
+          "exhaustive": false,
+          "n_subsets": 2998,
+          "bin_excess": {
+            "0": 2450,
+            "1": 549,
+            "2": 1
+          }
+        },
+        {
+          "lane": "SIN-LAX",
+          "n_members": 19,
+          "exhaustive": false,
+          "n_subsets": 2992,
+          "bin_excess": {
+            "0": 2889,
+            "1": 111
+          }
+        }
+      ]
+    }
+  ]
+}

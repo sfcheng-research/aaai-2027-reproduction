@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{2pt}
+
+\caption{Mean elapsed time for table construction and all arrivals, in the indicated units. Appendix~\ref{app:timings} reports each run, its CPU time and the time for a separate audit.}
+\label{tab:stage-times}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Case (unit) & Tables & Shapley & LP/QP & Separation & Wall \\
+\midrule
+Conc. 30 (s) & 34.64 & 2.50 & 0.09 & 0.24 & 37.47 \\
+Frag. 30 (s) & 0.36 & 0.05 & 0.06 & 0.02 & 0.50 \\
+Hom. 30 (min) & 17.50 & 2.92 & $<0.01$ & 0.03 & 20.45 \\
+Sparse 1,280 (min) & 0.31 & 0.10 & 0.21 & 32.17 & 32.84 \\
+Sparse 300 (h) & 7.96 & 0.03 & $<0.01$ & 11.31 & 19.31 \\
+\bottomrule
+\end{tabular}
+\end{table}

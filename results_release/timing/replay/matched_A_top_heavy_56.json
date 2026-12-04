@@ -1,0 +1,99 @@
+{
+ "family": "matched",
+ "structure": "A_top_heavy",
+ "seed": 56,
+ "n": 30,
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "provenance": {
+  "python": "3.12.13",
+  "cplex": "22.2.0.0",
+  "cpu_count": 144,
+  "thread_caps": {
+   "OMP_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "DSFAP_CPLEX_THREADS": "1"
+  },
+  "revision": "4fe9a54572ad135289b3f03f7a93a159b7474531",
+  "runner_sha256": "642801a196821581a338864e844e2fd8a6f3bfeced379276a5c17146f677a97b",
+  "input_sha256": "025b418662334bf435a76bc0b269f27734b542c00216972218efb5f5eff49236"
+ },
+ "tables_s": 33.11551564070396,
+ "shapley_s": 2.345226115779951,
+ "lp_s": 0.03462029411457479,
+ "qp_s": 0.025532966013997793,
+ "separation_s": 0.16028230218216777,
+ "separation_cpu_s": 0.15953538899995579,
+ "dsfap_wall_s": 35.68919320520945,
+ "dsfap_cpu_s": 35.60618352100005,
+ "audit_s": 0.04977604444138706,
+ "comparison_wall_s": 39.34342715679668,
+ "comparison_cpu_s": 39.247437365,
+ "fairest_core_wall_s": 1.5973920782562345,
+ "static_cos_wall_s": 1.8071402662899345,
+ "comparison_errors": {
+  "dsfap": {
+   "final_l2": 5.6843418860808015e-12,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 0.0,
+   "n_cons_violations": 0
+  },
+  "shapley_only": {
+   "final_l2": 0.0,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 1.2750423789217977e-14,
+   "n_cons_violations": 0
+  },
+  "fairest_core": {
+   "final_l2": 2.4920154828578234e-10,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 0.0,
+   "n_cons_violations": 0
+  },
+  "static_cos": {
+   "final_l2": 2.4920154828578234e-10,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 0.0,
+   "n_cons_violations": 0
+  },
+  "online_mc": {
+   "final_l2": 3.637978807091713e-12,
+   "max_stab_pct": 0.0,
+   "final_subsidy_pct": 0.0,
+   "n_cons_violations": 0
+  }
+ },
+ "parity_ok": true,
+ "differences": []
+}

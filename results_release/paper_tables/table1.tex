@@ -1,0 +1,32 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{1.5pt}
+\renewcommand{\arraystretch}{0.95}
+\caption{Baseline comparison, $n = 30$: $\ell_2$ to Shapley at the final step; max stability violation (\% of $v_t(C)$) and consistency violations over the whole horizon. At each arrival the exact separator checks DSFAP's post-QP allocation.
+Mean $\pm$ std over ten matched instances; see text. Among the five rules shown, only DSFAP pays a closing subsidy. Section~\ref{sec:market} reports subsidy levels for the unconditioned instances.}
+\label{tab:baselines}
+\begin{tabular}{llccc}
+\toprule
+Struct. & Mechanism & $\ell_2$ & maxStab\% & \#Cons. \\
+\midrule
+Conc. & DSFAP         & $2{,}085 \pm 241$     & $0.00 \pm 0.00$ & $0 \pm 0$    \\
+      & Shapley       & $0 \pm 0$             & $1.73 \pm 0.20$ & $74 \pm 7$   \\
+      & Fair.\ core   & $7{,}263 \pm 1{,}138$ & $0.75 \pm 0.83$ & $164 \pm 15$ \\
+      & CoS           & $7{,}263 \pm 1{,}138$ & $0.00 \pm 0.00$ & $168 \pm 8$ \\
+      & Online MC & $17{,}427 \pm 1{,}062$ & $1.46 \pm 0.55$ & $0 \pm 0$ \\
+\midrule
+Frag. & DSFAP         & $3{,}492 \pm 1{,}091$ & $0.00 \pm 0.00$ & $0 \pm 0$    \\
+      & Shapley       & $0 \pm 0$             & $1.61 \pm 0.67$ & $67 \pm 7$   \\
+      & Fair.\ core   & $1{,}282 \pm 1{,}204$ & $0.00 \pm 0.00$ & $168 \pm 17$ \\
+      & CoS           & $1{,}282 \pm 1{,}204$ & $0.00 \pm 0.00$ & $168 \pm 17$ \\
+      & Online MC & $45{,}486 \pm 3{,}162$ & $6.28 \pm 1.44$ & $0 \pm 0$ \\
+\midrule
+Homog.& DSFAP         & $9{,}218 \pm 1{,}407$     & $0.00 \pm 0.00$ & $0 \pm 0$    \\
+      & Shapley       & $0 \pm 0$             & $2.99 \pm 0.63$ & $235 \pm 8$  \\
+      & Fair.\ core   & $6{,}690 \pm 3{,}351$ & $2.35 \pm 0.63$ & $224 \pm 11$  \\
+      & CoS           & $6{,}690 \pm 3{,}351$ & $0.00 \pm 0.00$ & $225 \pm 13$ \\
+      & Online MC & $38{,}323 \pm 2{,}330$ & $6.59 \pm 2.97$ & $0 \pm 0$ \\
+\bottomrule
+\end{tabular}
+\end{table}

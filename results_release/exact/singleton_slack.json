@@ -1,0 +1,6249 @@
+{
+ "summary": {
+  "n_forwarder_instances": 600,
+  "n_with_gap": 15,
+  "gap_pct_sorted": [
+   10.591,
+   10.139,
+   1.312,
+   0.861,
+   0.803,
+   0.757,
+   0.739,
+   0.719,
+   0.698,
+   0.672,
+   0.672,
+   0.663,
+   0.629,
+   0.624,
+   0.613
+  ],
+  "largest_gaps": [
+   {
+    "struct": "Fragmented (5/15/80)",
+    "seed": 45,
+    "agent": 12,
+    "v_ffd": 12959.0,
+    "v_ex": 11718.0,
+    "gap_pct": 10.590544461512204,
+    "shares_lane": true,
+    "n_lanes": 2
+   },
+   {
+    "struct": "Fragmented (5/15/80)",
+    "seed": 49,
+    "agent": 18,
+    "v_ffd": 11743.0,
+    "v_ex": 10662.0,
+    "gap_pct": 10.13881072969424,
+    "shares_lane": true,
+    "n_lanes": 2
+   },
+   {
+    "struct": "Concentrated (25/25/50)",
+    "seed": 49,
+    "agent": 5,
+    "v_ffd": 90906.0,
+    "v_ex": 89729.0,
+    "gap_pct": 1.3117275351335689,
+    "shares_lane": true,
+    "n_lanes": 6
+   }
+  ],
+  "n_sharing_no_lane": 0,
+  "worst_trajectory": [
+   {
+    "t": 13,
+    "x": 10047.983333333334,
+    "phi": 10047.983333333334,
+    "x_pct_exact_standalone": 85.74827900096717,
+    "x_pct_ffd_standalone": 77.53671836818685
+   },
+   {
+    "t": 14,
+    "x": 10047.983333333334,
+    "phi": 10047.983333333334,
+    "x_pct_exact_standalone": 85.74827900096717,
+    "x_pct_ffd_standalone": 77.53671836818685
+   },
+   {
+    "t": 15,
+    "x": 10047.983333333334,
+    "phi": 10047.983333333334,
+    "x_pct_exact_standalone": 85.74827900096717,
+    "x_pct_ffd_standalone": 77.53671836818685
+   },
+   {
+    "t": 16,
+    "x": 10047.983333333334,
+    "phi": 10047.983333333334,
+    "x_pct_exact_standalone": 85.74827900096717,
+    "x_pct_ffd_standalone": 77.53671836818685
+   },
+   {
+    "t": 17,
+    "x": 10047.983333333334,
+    "phi": 10047.983333333334,
+    "x_pct_exact_standalone": 85.74827900096717,
+    "x_pct_ffd_standalone": 77.53671836818685
+   },
+   {
+    "t": 18,
+    "x": 10047.983333333334,
+    "phi": 10108.992857142855,
+    "x_pct_exact_standalone": 85.74827900096717,
+    "x_pct_ffd_standalone": 77.53671836818685
+   },
+   {
+    "t": 19,
+    "x": 10047.983333333334,
+    "phi": 10108.992857142855,
+    "x_pct_exact_standalone": 85.74827900096717,
+    "x_pct_ffd_standalone": 77.53671836818685
+   },
+   {
+    "t": 20,
+    "x": 10047.983333333334,
+    "phi": 10108.992857142855,
+    "x_pct_exact_standalone": 85.74827900096717,
+    "x_pct_ffd_standalone": 77.53671836818685
+   },
+   {
+    "t": 21,
+    "x": 10047.983333333334,
+    "phi": 10108.992857142855,
+    "x_pct_exact_standalone": 85.74827900096717,
+    "x_pct_ffd_standalone": 77.53671836818685
+   },
+   {
+    "t": 22,
+    "x": 10047.983333333334,
+    "phi": 10108.992857142855,
+    "x_pct_exact_standalone": 85.74827900096717,
+    "x_pct_ffd_standalone": 77.53671836818685
+   },
+   {
+    "t": 23,
+    "x": 9961.774999999996,
+    "phi": 9961.774999999996,
+    "x_pct_exact_standalone": 85.01258747226487,
+    "x_pct_ffd_standalone": 76.87147928080867
+   },
+   {
+    "t": 24,
+    "x": 9961.774999999996,
+    "phi": 9961.774999999996,
+    "x_pct_exact_standalone": 85.01258747226487,
+    "x_pct_ffd_standalone": 76.87147928080867
+   },
+   {
+    "t": 25,
+    "x": 9961.774999999996,
+    "phi": 9961.774999999996,
+    "x_pct_exact_standalone": 85.01258747226487,
+    "x_pct_ffd_standalone": 76.87147928080867
+   },
+   {
+    "t": 26,
+    "x": 9961.774999999996,
+    "phi": 9961.774999999996,
+    "x_pct_exact_standalone": 85.01258747226487,
+    "x_pct_ffd_standalone": 76.87147928080867
+   },
+   {
+    "t": 27,
+    "x": 9961.774999999996,
+    "phi": 9961.774999999996,
+    "x_pct_exact_standalone": 85.01258747226487,
+    "x_pct_ffd_standalone": 76.87147928080867
+   },
+   {
+    "t": 28,
+    "x": 9943.482142857147,
+    "phi": 9943.482142857147,
+    "x_pct_exact_standalone": 84.8564784336674,
+    "x_pct_ffd_standalone": 76.73031979980821
+   },
+   {
+    "t": 29,
+    "x": 9943.482142857147,
+    "phi": 9943.482142857147,
+    "x_pct_exact_standalone": 84.8564784336674,
+    "x_pct_ffd_standalone": 76.73031979980821
+   },
+   {
+    "t": 30,
+    "x": 9943.482142857147,
+    "phi": 9943.482142857147,
+    "x_pct_exact_standalone": 84.8564784336674,
+    "x_pct_ffd_standalone": 76.73031979980821
+   }
+  ],
+  "n_forwarder_steps_with_gap": 362,
+  "max_overcharge_pct_exact_standalone": -1.4275750842741388,
+  "max_overcharge_at": {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "t": 2,
+   "agent": 1
+  },
+  "min_slack_over_gap": 2.345702390545259,
+  "min_slack_over_gap_at": {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "t": 13,
+   "agent": 12
+  },
+  "min_slack_over_gap_by_struct": {
+   "Concentrated (25/25/50)": 3.1231766618044183,
+   "Fragmented (5/15/80)": 2.345702390545259
+  },
+  "n_steps_ir_tight": 20,
+  "ir_tight_at_t": [
+   1
+  ],
+  "n_steps_ir_tight_with_gap": 0,
+  "max_x_over_ffd_standalone_pct_after_t1": 99.15170605048758,
+  "closing_x_pct_ffd_standalone": {
+   "min": 41.409247035920714,
+   "p10": 55.7441703413128,
+   "median": 68.08665252541067,
+   "p90": 88.99448073240895,
+   "max": 94.51762436674197
+  },
+  "closing_x_pct_exact_standalone": {
+   "min": 41.409247035920714,
+   "p10": 55.7441703413128,
+   "median": 68.08665252541067,
+   "p90": 88.99448073240895,
+   "max": 95.10699819361876
+  },
+  "closing_phi_pct_ffd_standalone": {
+   "min": 43.93407724772474,
+   "p10": 58.17294760589055,
+   "median": 69.72597482867053,
+   "p90": 89.11783819931472,
+   "max": 94.51762436674197
+  },
+  "closing_x_pct_exact_standalone_by_struct": {
+   "Concentrated (25/25/50)": {
+    "min": 41.409247035920714,
+    "p10": 53.67526698719269,
+    "median": 62.80101668891791,
+    "p90": 90.74486976500607,
+    "max": 95.10699819361876
+   },
+   "Fragmented (5/15/80)": {
+    "min": 53.641781582281666,
+    "p10": 64.43604531878196,
+    "median": 72.42712468315081,
+    "p90": 81.78319709560793,
+    "max": 93.24433656957926
+   }
+  },
+  "n_forwarder_steps": 9300
+ },
+ "agents": [
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 0,
+   "v_ffd": 91278.0,
+   "v_ex": 91278.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 1,
+   "v_ffd": 81958.0,
+   "v_ex": 81958.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 2,
+   "v_ffd": 28855.0,
+   "v_ex": 28855.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 3,
+   "v_ffd": 37110.0,
+   "v_ex": 37110.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 4,
+   "v_ffd": 25458.0,
+   "v_ex": 25458.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 5,
+   "v_ffd": 42915.0,
+   "v_ex": 42915.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 6,
+   "v_ffd": 11836.0,
+   "v_ex": 11836.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 7,
+   "v_ffd": 14270.0,
+   "v_ex": 14270.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 8,
+   "v_ffd": 11640.0,
+   "v_ex": 11640.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 9,
+   "v_ffd": 12867.0,
+   "v_ex": 12867.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 10,
+   "v_ffd": 12167.0,
+   "v_ex": 12167.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 11,
+   "v_ffd": 17971.0,
+   "v_ex": 17971.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 12,
+   "v_ffd": 12882.0,
+   "v_ex": 12882.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 13,
+   "v_ffd": 15191.0,
+   "v_ex": 15191.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 14,
+   "v_ffd": 12395.0,
+   "v_ex": 12395.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 15,
+   "v_ffd": 12080.0,
+   "v_ex": 12080.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 16,
+   "v_ffd": 8825.0,
+   "v_ex": 8825.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 17,
+   "v_ffd": 13424.0,
+   "v_ex": 13424.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 18,
+   "v_ffd": 10335.0,
+   "v_ex": 10335.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 19,
+   "v_ffd": 11242.0,
+   "v_ex": 11242.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 20,
+   "v_ffd": 13456.0,
+   "v_ex": 13456.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 21,
+   "v_ffd": 12461.0,
+   "v_ex": 12461.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 22,
+   "v_ffd": 10372.0,
+   "v_ex": 10372.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 23,
+   "v_ffd": 14686.0,
+   "v_ex": 14686.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 24,
+   "v_ffd": 13080.0,
+   "v_ex": 13080.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 25,
+   "v_ffd": 16891.0,
+   "v_ex": 16891.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 26,
+   "v_ffd": 12220.0,
+   "v_ex": 12220.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 27,
+   "v_ffd": 12090.0,
+   "v_ex": 12090.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 28,
+   "v_ffd": 10515.0,
+   "v_ex": 10515.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 42,
+   "agent": 29,
+   "v_ffd": 17125.0,
+   "v_ex": 17125.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 0,
+   "v_ffd": 91536.0,
+   "v_ex": 91536.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 1,
+   "v_ffd": 67672.0,
+   "v_ex": 67672.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 2,
+   "v_ffd": 23013.0,
+   "v_ex": 23013.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 3,
+   "v_ffd": 37882.0,
+   "v_ex": 37882.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 4,
+   "v_ffd": 21562.0,
+   "v_ex": 21562.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 5,
+   "v_ffd": 36737.0,
+   "v_ex": 36737.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 6,
+   "v_ffd": 14309.0,
+   "v_ex": 14309.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 7,
+   "v_ffd": 12084.0,
+   "v_ex": 12084.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 8,
+   "v_ffd": 10725.0,
+   "v_ex": 10725.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 9,
+   "v_ffd": 12022.0,
+   "v_ex": 12022.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 10,
+   "v_ffd": 12354.0,
+   "v_ex": 12354.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 11,
+   "v_ffd": 17878.0,
+   "v_ex": 17878.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 12,
+   "v_ffd": 7548.0,
+   "v_ex": 7548.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 13,
+   "v_ffd": 9611.0,
+   "v_ex": 9611.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 14,
+   "v_ffd": 14467.0,
+   "v_ex": 14467.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 15,
+   "v_ffd": 13877.0,
+   "v_ex": 13877.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 16,
+   "v_ffd": 11302.0,
+   "v_ex": 11302.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 17,
+   "v_ffd": 11090.0,
+   "v_ex": 11090.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 18,
+   "v_ffd": 12780.0,
+   "v_ex": 12780.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 19,
+   "v_ffd": 15708.0,
+   "v_ex": 15708.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 20,
+   "v_ffd": 12074.0,
+   "v_ex": 12074.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 21,
+   "v_ffd": 13848.0,
+   "v_ex": 13848.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 22,
+   "v_ffd": 12818.0,
+   "v_ex": 12818.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 23,
+   "v_ffd": 14530.0,
+   "v_ex": 14530.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 24,
+   "v_ffd": 8312.0,
+   "v_ex": 8312.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 25,
+   "v_ffd": 9412.0,
+   "v_ex": 9412.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 26,
+   "v_ffd": 15248.0,
+   "v_ex": 15248.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 27,
+   "v_ffd": 11056.0,
+   "v_ex": 11056.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 28,
+   "v_ffd": 12813.0,
+   "v_ex": 12813.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 43,
+   "agent": 29,
+   "v_ffd": 8698.0,
+   "v_ex": 8698.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 0,
+   "v_ffd": 76349.0,
+   "v_ex": 76349.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 1,
+   "v_ffd": 86053.0,
+   "v_ex": 86053.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 2,
+   "v_ffd": 23249.0,
+   "v_ex": 23249.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 3,
+   "v_ffd": 35055.0,
+   "v_ex": 35055.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 4,
+   "v_ffd": 18721.0,
+   "v_ex": 18721.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 5,
+   "v_ffd": 30104.0,
+   "v_ex": 30104.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 6,
+   "v_ffd": 13040.0,
+   "v_ex": 13040.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 7,
+   "v_ffd": 13025.0,
+   "v_ex": 13025.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 8,
+   "v_ffd": 17728.0,
+   "v_ex": 17728.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 9,
+   "v_ffd": 10584.0,
+   "v_ex": 10584.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 10,
+   "v_ffd": 18093.0,
+   "v_ex": 18093.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 11,
+   "v_ffd": 16124.0,
+   "v_ex": 16124.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 12,
+   "v_ffd": 12888.0,
+   "v_ex": 12888.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 13,
+   "v_ffd": 13584.0,
+   "v_ex": 13584.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 14,
+   "v_ffd": 13446.0,
+   "v_ex": 13446.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 15,
+   "v_ffd": 12111.0,
+   "v_ex": 12111.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 16,
+   "v_ffd": 14844.0,
+   "v_ex": 14844.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 17,
+   "v_ffd": 16120.0,
+   "v_ex": 16120.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 18,
+   "v_ffd": 11660.0,
+   "v_ex": 11660.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 19,
+   "v_ffd": 10965.0,
+   "v_ex": 10965.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 20,
+   "v_ffd": 12744.0,
+   "v_ex": 12744.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 21,
+   "v_ffd": 13938.0,
+   "v_ex": 13938.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 22,
+   "v_ffd": 11165.0,
+   "v_ex": 11165.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 23,
+   "v_ffd": 7114.0,
+   "v_ex": 7114.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 24,
+   "v_ffd": 12519.0,
+   "v_ex": 12519.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 25,
+   "v_ffd": 19180.0,
+   "v_ex": 19180.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 26,
+   "v_ffd": 17400.0,
+   "v_ex": 17400.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 27,
+   "v_ffd": 12030.0,
+   "v_ex": 12030.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 28,
+   "v_ffd": 11909.0,
+   "v_ex": 11909.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 44,
+   "agent": 29,
+   "v_ffd": 10038.0,
+   "v_ex": 10038.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 0,
+   "v_ffd": 100006.0,
+   "v_ex": 100006.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 1,
+   "v_ffd": 98385.0,
+   "v_ex": 98385.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 2,
+   "v_ffd": 34206.0,
+   "v_ex": 34206.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 3,
+   "v_ffd": 41083.0,
+   "v_ex": 41083.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 4,
+   "v_ffd": 32736.0,
+   "v_ex": 32736.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 5,
+   "v_ffd": 36930.0,
+   "v_ex": 36930.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 6,
+   "v_ffd": 15048.0,
+   "v_ex": 15048.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 7,
+   "v_ffd": 10039.0,
+   "v_ex": 10039.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 8,
+   "v_ffd": 11446.0,
+   "v_ex": 11446.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 9,
+   "v_ffd": 9252.0,
+   "v_ex": 9252.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 10,
+   "v_ffd": 15864.0,
+   "v_ex": 15864.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 11,
+   "v_ffd": 9252.0,
+   "v_ex": 9252.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 12,
+   "v_ffd": 12959.0,
+   "v_ex": 11718.0,
+   "gap_pct": 10.590544461512204,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 13,
+   "v_ffd": 14475.0,
+   "v_ex": 14475.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 14,
+   "v_ffd": 10755.0,
+   "v_ex": 10755.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 15,
+   "v_ffd": 8480.0,
+   "v_ex": 8480.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 16,
+   "v_ffd": 16920.0,
+   "v_ex": 16920.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 17,
+   "v_ffd": 9120.0,
+   "v_ex": 9120.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 18,
+   "v_ffd": 10324.0,
+   "v_ex": 10324.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 19,
+   "v_ffd": 12811.0,
+   "v_ex": 12811.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 20,
+   "v_ffd": 14182.0,
+   "v_ex": 14182.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 21,
+   "v_ffd": 13589.0,
+   "v_ex": 13589.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 22,
+   "v_ffd": 13488.0,
+   "v_ex": 13488.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 23,
+   "v_ffd": 14807.0,
+   "v_ex": 14807.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 24,
+   "v_ffd": 11821.0,
+   "v_ex": 11821.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 25,
+   "v_ffd": 11660.0,
+   "v_ex": 11660.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 26,
+   "v_ffd": 9157.0,
+   "v_ex": 9157.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 27,
+   "v_ffd": 9413.0,
+   "v_ex": 9413.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 28,
+   "v_ffd": 12881.0,
+   "v_ex": 12881.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 45,
+   "agent": 29,
+   "v_ffd": 12947.0,
+   "v_ex": 12947.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 0,
+   "v_ffd": 70471.0,
+   "v_ex": 70471.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 1,
+   "v_ffd": 73972.0,
+   "v_ex": 73972.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 2,
+   "v_ffd": 30679.0,
+   "v_ex": 30679.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 3,
+   "v_ffd": 37676.0,
+   "v_ex": 37676.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 4,
+   "v_ffd": 25400.0,
+   "v_ex": 25400.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 5,
+   "v_ffd": 31960.0,
+   "v_ex": 31960.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 6,
+   "v_ffd": 9768.0,
+   "v_ex": 9768.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 7,
+   "v_ffd": 11235.0,
+   "v_ex": 11235.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 8,
+   "v_ffd": 15524.0,
+   "v_ex": 15524.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 9,
+   "v_ffd": 10210.0,
+   "v_ex": 10210.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 10,
+   "v_ffd": 10804.0,
+   "v_ex": 10804.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 11,
+   "v_ffd": 14814.0,
+   "v_ex": 14814.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 12,
+   "v_ffd": 11875.0,
+   "v_ex": 11875.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 13,
+   "v_ffd": 10137.0,
+   "v_ex": 10137.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 14,
+   "v_ffd": 11124.0,
+   "v_ex": 11124.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 15,
+   "v_ffd": 9977.0,
+   "v_ex": 9977.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 16,
+   "v_ffd": 9987.0,
+   "v_ex": 9987.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 17,
+   "v_ffd": 14092.0,
+   "v_ex": 14092.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 18,
+   "v_ffd": 8348.0,
+   "v_ex": 8348.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 19,
+   "v_ffd": 18608.0,
+   "v_ex": 18608.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 20,
+   "v_ffd": 13338.0,
+   "v_ex": 13338.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 21,
+   "v_ffd": 13429.0,
+   "v_ex": 13429.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 22,
+   "v_ffd": 10271.0,
+   "v_ex": 10271.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 23,
+   "v_ffd": 9829.0,
+   "v_ex": 9829.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 24,
+   "v_ffd": 13062.0,
+   "v_ex": 13062.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 25,
+   "v_ffd": 14626.0,
+   "v_ex": 14626.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 26,
+   "v_ffd": 9850.0,
+   "v_ex": 9850.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 27,
+   "v_ffd": 11983.0,
+   "v_ex": 11983.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 28,
+   "v_ffd": 12063.0,
+   "v_ex": 12063.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 46,
+   "agent": 29,
+   "v_ffd": 11740.0,
+   "v_ex": 11740.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 0,
+   "v_ffd": 93288.0,
+   "v_ex": 93288.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 1,
+   "v_ffd": 99736.0,
+   "v_ex": 99736.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 2,
+   "v_ffd": 20740.0,
+   "v_ex": 20740.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 3,
+   "v_ffd": 32640.0,
+   "v_ex": 32640.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 4,
+   "v_ffd": 19456.0,
+   "v_ex": 19456.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 5,
+   "v_ffd": 45358.0,
+   "v_ex": 45358.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 6,
+   "v_ffd": 15995.0,
+   "v_ex": 15995.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 7,
+   "v_ffd": 12624.0,
+   "v_ex": 12624.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 8,
+   "v_ffd": 14957.0,
+   "v_ex": 14957.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 9,
+   "v_ffd": 12991.0,
+   "v_ex": 12991.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 10,
+   "v_ffd": 15960.0,
+   "v_ex": 15960.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 11,
+   "v_ffd": 12312.0,
+   "v_ex": 12312.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 12,
+   "v_ffd": 10816.0,
+   "v_ex": 10816.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 13,
+   "v_ffd": 11845.0,
+   "v_ex": 11845.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 14,
+   "v_ffd": 8046.0,
+   "v_ex": 8046.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 15,
+   "v_ffd": 12598.0,
+   "v_ex": 12598.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 16,
+   "v_ffd": 16763.0,
+   "v_ex": 16763.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 17,
+   "v_ffd": 12828.0,
+   "v_ex": 12828.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 18,
+   "v_ffd": 15312.0,
+   "v_ex": 15312.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 19,
+   "v_ffd": 9073.0,
+   "v_ex": 9073.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 20,
+   "v_ffd": 12943.0,
+   "v_ex": 12943.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 21,
+   "v_ffd": 13833.0,
+   "v_ex": 13833.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 22,
+   "v_ffd": 12184.0,
+   "v_ex": 12184.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 23,
+   "v_ffd": 10014.0,
+   "v_ex": 10014.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 24,
+   "v_ffd": 10587.0,
+   "v_ex": 10587.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 25,
+   "v_ffd": 10524.0,
+   "v_ex": 10524.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 26,
+   "v_ffd": 12661.0,
+   "v_ex": 12661.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 27,
+   "v_ffd": 12209.0,
+   "v_ex": 12209.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 28,
+   "v_ffd": 10660.0,
+   "v_ex": 10660.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 47,
+   "agent": 29,
+   "v_ffd": 10356.0,
+   "v_ex": 10356.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 0,
+   "v_ffd": 92320.0,
+   "v_ex": 92320.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 1,
+   "v_ffd": 113302.0,
+   "v_ex": 113302.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 2,
+   "v_ffd": 30276.0,
+   "v_ex": 30276.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 3,
+   "v_ffd": 39162.0,
+   "v_ex": 39162.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 4,
+   "v_ffd": 26390.0,
+   "v_ex": 26390.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 5,
+   "v_ffd": 38631.0,
+   "v_ex": 38631.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 6,
+   "v_ffd": 12452.0,
+   "v_ex": 12452.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 7,
+   "v_ffd": 14909.0,
+   "v_ex": 14909.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 8,
+   "v_ffd": 11606.0,
+   "v_ex": 11606.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 9,
+   "v_ffd": 15592.0,
+   "v_ex": 15592.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 10,
+   "v_ffd": 10605.0,
+   "v_ex": 10605.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 11,
+   "v_ffd": 12346.0,
+   "v_ex": 12346.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 12,
+   "v_ffd": 13080.0,
+   "v_ex": 13080.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 13,
+   "v_ffd": 13041.0,
+   "v_ex": 13041.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 14,
+   "v_ffd": 7643.0,
+   "v_ex": 7643.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 15,
+   "v_ffd": 14382.0,
+   "v_ex": 14382.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 16,
+   "v_ffd": 13151.0,
+   "v_ex": 13151.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 17,
+   "v_ffd": 14834.0,
+   "v_ex": 14834.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 18,
+   "v_ffd": 8120.0,
+   "v_ex": 8120.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 19,
+   "v_ffd": 11979.0,
+   "v_ex": 11979.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 20,
+   "v_ffd": 11615.0,
+   "v_ex": 11615.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 21,
+   "v_ffd": 8962.0,
+   "v_ex": 8962.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 22,
+   "v_ffd": 16532.0,
+   "v_ex": 16532.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 23,
+   "v_ffd": 12810.0,
+   "v_ex": 12810.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 24,
+   "v_ffd": 12979.0,
+   "v_ex": 12979.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 25,
+   "v_ffd": 11659.0,
+   "v_ex": 11659.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 26,
+   "v_ffd": 11520.0,
+   "v_ex": 11520.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 27,
+   "v_ffd": 8678.0,
+   "v_ex": 8678.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 28,
+   "v_ffd": 12510.0,
+   "v_ex": 12510.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 48,
+   "agent": 29,
+   "v_ffd": 13579.0,
+   "v_ex": 13579.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 0,
+   "v_ffd": 86336.0,
+   "v_ex": 86336.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 1,
+   "v_ffd": 84666.0,
+   "v_ex": 84666.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 2,
+   "v_ffd": 26556.0,
+   "v_ex": 26556.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 3,
+   "v_ffd": 32612.0,
+   "v_ex": 32612.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 4,
+   "v_ffd": 16183.0,
+   "v_ex": 16183.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 5,
+   "v_ffd": 36315.0,
+   "v_ex": 36315.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 6,
+   "v_ffd": 9612.0,
+   "v_ex": 9612.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 7,
+   "v_ffd": 13075.0,
+   "v_ex": 13075.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 8,
+   "v_ffd": 13613.0,
+   "v_ex": 13613.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 9,
+   "v_ffd": 9167.0,
+   "v_ex": 9167.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 10,
+   "v_ffd": 10258.0,
+   "v_ex": 10258.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 11,
+   "v_ffd": 18900.0,
+   "v_ex": 18900.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 12,
+   "v_ffd": 14823.0,
+   "v_ex": 14823.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 13,
+   "v_ffd": 10601.0,
+   "v_ex": 10601.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 14,
+   "v_ffd": 17391.0,
+   "v_ex": 17391.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 15,
+   "v_ffd": 8139.0,
+   "v_ex": 8139.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 16,
+   "v_ffd": 12228.0,
+   "v_ex": 12228.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 17,
+   "v_ffd": 11897.0,
+   "v_ex": 11897.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 18,
+   "v_ffd": 11743.0,
+   "v_ex": 10662.0,
+   "gap_pct": 10.13881072969424,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 19,
+   "v_ffd": 17585.0,
+   "v_ex": 17585.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 20,
+   "v_ffd": 13782.0,
+   "v_ex": 13782.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 21,
+   "v_ffd": 14244.0,
+   "v_ex": 14244.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 22,
+   "v_ffd": 17430.0,
+   "v_ex": 17430.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 23,
+   "v_ffd": 11948.0,
+   "v_ex": 11948.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 24,
+   "v_ffd": 12493.0,
+   "v_ex": 12493.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 25,
+   "v_ffd": 10087.0,
+   "v_ex": 10087.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 26,
+   "v_ffd": 10326.0,
+   "v_ex": 10326.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 27,
+   "v_ffd": 12844.0,
+   "v_ex": 12844.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 28,
+   "v_ffd": 12460.0,
+   "v_ex": 12460.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 49,
+   "agent": 29,
+   "v_ffd": 12003.0,
+   "v_ex": 12003.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 0,
+   "v_ffd": 83915.0,
+   "v_ex": 83915.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 1,
+   "v_ffd": 79059.0,
+   "v_ex": 79059.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 2,
+   "v_ffd": 28588.0,
+   "v_ex": 28588.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 3,
+   "v_ffd": 35237.0,
+   "v_ex": 35237.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 4,
+   "v_ffd": 25628.0,
+   "v_ex": 25628.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 5,
+   "v_ffd": 39668.0,
+   "v_ex": 39668.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 6,
+   "v_ffd": 11121.0,
+   "v_ex": 11121.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 7,
+   "v_ffd": 11245.0,
+   "v_ex": 11245.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 8,
+   "v_ffd": 10209.0,
+   "v_ex": 10209.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 9,
+   "v_ffd": 11065.0,
+   "v_ex": 11065.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 10,
+   "v_ffd": 11615.0,
+   "v_ex": 11615.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 11,
+   "v_ffd": 15482.0,
+   "v_ex": 15482.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 12,
+   "v_ffd": 14185.0,
+   "v_ex": 14185.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 13,
+   "v_ffd": 13895.0,
+   "v_ex": 13895.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 14,
+   "v_ffd": 11210.0,
+   "v_ex": 11210.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 15,
+   "v_ffd": 14907.0,
+   "v_ex": 14907.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 16,
+   "v_ffd": 16706.0,
+   "v_ex": 16706.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 17,
+   "v_ffd": 11034.0,
+   "v_ex": 11034.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 18,
+   "v_ffd": 9304.0,
+   "v_ex": 9304.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 19,
+   "v_ffd": 8336.0,
+   "v_ex": 8336.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 20,
+   "v_ffd": 10417.0,
+   "v_ex": 10417.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 21,
+   "v_ffd": 9522.0,
+   "v_ex": 9522.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 22,
+   "v_ffd": 14196.0,
+   "v_ex": 14196.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 23,
+   "v_ffd": 15634.0,
+   "v_ex": 15634.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 24,
+   "v_ffd": 9941.0,
+   "v_ex": 9941.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 25,
+   "v_ffd": 16068.0,
+   "v_ex": 16068.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 26,
+   "v_ffd": 11508.0,
+   "v_ex": 11508.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 27,
+   "v_ffd": 14628.0,
+   "v_ex": 14628.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 28,
+   "v_ffd": 13750.0,
+   "v_ex": 13750.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 50,
+   "agent": 29,
+   "v_ffd": 14777.0,
+   "v_ex": 14777.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 0,
+   "v_ffd": 110581.0,
+   "v_ex": 110581.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 1,
+   "v_ffd": 92381.0,
+   "v_ex": 91764.0,
+   "gap_pct": 0.6723769670023103,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 2,
+   "v_ffd": 25678.0,
+   "v_ex": 25678.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 3,
+   "v_ffd": 32946.0,
+   "v_ex": 32946.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 4,
+   "v_ffd": 19088.0,
+   "v_ex": 19088.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 5,
+   "v_ffd": 39028.0,
+   "v_ex": 39028.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 6,
+   "v_ffd": 11100.0,
+   "v_ex": 11100.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 7,
+   "v_ffd": 12760.0,
+   "v_ex": 12760.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 8,
+   "v_ffd": 13385.0,
+   "v_ex": 13385.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 9,
+   "v_ffd": 13127.0,
+   "v_ex": 13127.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 10,
+   "v_ffd": 11048.0,
+   "v_ex": 11048.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 11,
+   "v_ffd": 13128.0,
+   "v_ex": 13128.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 12,
+   "v_ffd": 17722.0,
+   "v_ex": 17722.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 13,
+   "v_ffd": 11968.0,
+   "v_ex": 11968.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 14,
+   "v_ffd": 13110.0,
+   "v_ex": 13110.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 15,
+   "v_ffd": 13218.0,
+   "v_ex": 13218.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 16,
+   "v_ffd": 12168.0,
+   "v_ex": 12168.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 17,
+   "v_ffd": 12820.0,
+   "v_ex": 12820.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 18,
+   "v_ffd": 8772.0,
+   "v_ex": 8772.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 19,
+   "v_ffd": 11199.0,
+   "v_ex": 11199.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 20,
+   "v_ffd": 12701.0,
+   "v_ex": 12701.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 21,
+   "v_ffd": 6654.0,
+   "v_ex": 6654.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 22,
+   "v_ffd": 13159.0,
+   "v_ex": 13159.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 23,
+   "v_ffd": 10014.0,
+   "v_ex": 10014.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 24,
+   "v_ffd": 17055.0,
+   "v_ex": 17055.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 25,
+   "v_ffd": 12841.0,
+   "v_ex": 12841.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 26,
+   "v_ffd": 11679.0,
+   "v_ex": 11679.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 27,
+   "v_ffd": 12019.0,
+   "v_ex": 12019.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 28,
+   "v_ffd": 12915.0,
+   "v_ex": 12915.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Fragmented (5/15/80)",
+   "seed": 51,
+   "agent": 29,
+   "v_ffd": 14240.0,
+   "v_ex": 14240.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 0,
+   "v_ffd": 91278.0,
+   "v_ex": 91278.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 1,
+   "v_ffd": 81958.0,
+   "v_ex": 81958.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 2,
+   "v_ffd": 103076.0,
+   "v_ex": 102432.0,
+   "gap_pct": 0.6287097781943143,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 3,
+   "v_ffd": 100509.0,
+   "v_ex": 100509.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 4,
+   "v_ffd": 77675.0,
+   "v_ex": 77675.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 5,
+   "v_ffd": 105289.0,
+   "v_ex": 105289.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 6,
+   "v_ffd": 86296.0,
+   "v_ex": 86296.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 7,
+   "v_ffd": 74630.0,
+   "v_ex": 73993.0,
+   "gap_pct": 0.8608922465638641,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 8,
+   "v_ffd": 26207.0,
+   "v_ex": 26207.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 9,
+   "v_ffd": 35488.0,
+   "v_ex": 35488.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 10,
+   "v_ffd": 24504.0,
+   "v_ex": 24504.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 11,
+   "v_ffd": 32884.0,
+   "v_ex": 32884.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 12,
+   "v_ffd": 24300.0,
+   "v_ex": 24300.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 13,
+   "v_ffd": 35708.0,
+   "v_ex": 35708.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 14,
+   "v_ffd": 21745.0,
+   "v_ex": 21745.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 15,
+   "v_ffd": 38700.0,
+   "v_ex": 38700.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 16,
+   "v_ffd": 20676.0,
+   "v_ex": 20676.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 17,
+   "v_ffd": 10024.0,
+   "v_ex": 10024.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 18,
+   "v_ffd": 10458.0,
+   "v_ex": 10458.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 19,
+   "v_ffd": 16564.0,
+   "v_ex": 16564.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 20,
+   "v_ffd": 12081.0,
+   "v_ex": 12081.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 21,
+   "v_ffd": 9170.0,
+   "v_ex": 9170.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 22,
+   "v_ffd": 14812.0,
+   "v_ex": 14812.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 23,
+   "v_ffd": 10560.0,
+   "v_ex": 10560.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 24,
+   "v_ffd": 14152.0,
+   "v_ex": 14152.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 25,
+   "v_ffd": 9910.0,
+   "v_ex": 9910.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 26,
+   "v_ffd": 14392.0,
+   "v_ex": 14392.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 27,
+   "v_ffd": 11484.0,
+   "v_ex": 11484.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 28,
+   "v_ffd": 13407.0,
+   "v_ex": 13407.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 42,
+   "agent": 29,
+   "v_ffd": 12231.0,
+   "v_ex": 12231.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 0,
+   "v_ffd": 91536.0,
+   "v_ex": 91536.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 1,
+   "v_ffd": 67672.0,
+   "v_ex": 67672.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 2,
+   "v_ffd": 85092.0,
+   "v_ex": 85092.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 3,
+   "v_ffd": 77711.0,
+   "v_ex": 77711.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 4,
+   "v_ffd": 92246.0,
+   "v_ex": 92246.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 5,
+   "v_ffd": 73698.0,
+   "v_ex": 73698.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 6,
+   "v_ffd": 96367.0,
+   "v_ex": 96367.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 7,
+   "v_ffd": 103922.0,
+   "v_ex": 103278.0,
+   "gap_pct": 0.6235597126203064,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 8,
+   "v_ffd": 28030.0,
+   "v_ex": 28030.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 9,
+   "v_ffd": 32434.0,
+   "v_ex": 32434.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 10,
+   "v_ffd": 26946.0,
+   "v_ex": 26946.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 11,
+   "v_ffd": 25100.0,
+   "v_ex": 25100.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 12,
+   "v_ffd": 25913.0,
+   "v_ex": 25913.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 13,
+   "v_ffd": 43822.0,
+   "v_ex": 43822.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 14,
+   "v_ffd": 22258.0,
+   "v_ex": 22258.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 15,
+   "v_ffd": 39417.0,
+   "v_ex": 39417.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 16,
+   "v_ffd": 8350.0,
+   "v_ex": 8350.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 17,
+   "v_ffd": 10908.0,
+   "v_ex": 10908.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 18,
+   "v_ffd": 16222.0,
+   "v_ex": 16222.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 19,
+   "v_ffd": 14554.0,
+   "v_ex": 14554.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 20,
+   "v_ffd": 14463.0,
+   "v_ex": 14463.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 21,
+   "v_ffd": 11949.0,
+   "v_ex": 11949.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 22,
+   "v_ffd": 9576.0,
+   "v_ex": 9576.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 23,
+   "v_ffd": 9897.0,
+   "v_ex": 9897.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 24,
+   "v_ffd": 13527.0,
+   "v_ex": 13527.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 25,
+   "v_ffd": 12281.0,
+   "v_ex": 12281.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 26,
+   "v_ffd": 10940.0,
+   "v_ex": 10940.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 27,
+   "v_ffd": 11575.0,
+   "v_ex": 11575.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 28,
+   "v_ffd": 13138.0,
+   "v_ex": 13138.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 43,
+   "agent": 29,
+   "v_ffd": 14140.0,
+   "v_ex": 14140.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 0,
+   "v_ffd": 76349.0,
+   "v_ex": 76349.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 1,
+   "v_ffd": 86053.0,
+   "v_ex": 86053.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 2,
+   "v_ffd": 82476.0,
+   "v_ex": 82476.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 3,
+   "v_ffd": 102199.0,
+   "v_ex": 102199.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 4,
+   "v_ffd": 89929.0,
+   "v_ex": 89929.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 5,
+   "v_ffd": 107566.0,
+   "v_ex": 107566.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 6,
+   "v_ffd": 91721.0,
+   "v_ex": 91721.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 7,
+   "v_ffd": 90143.0,
+   "v_ex": 89518.0,
+   "gap_pct": 0.6981836055318483,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 8,
+   "v_ffd": 26661.0,
+   "v_ex": 26661.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 9,
+   "v_ffd": 36132.0,
+   "v_ex": 36132.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 10,
+   "v_ffd": 19561.0,
+   "v_ex": 19561.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 11,
+   "v_ffd": 33156.0,
+   "v_ex": 33156.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 12,
+   "v_ffd": 21668.0,
+   "v_ex": 21668.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 13,
+   "v_ffd": 32026.0,
+   "v_ex": 32026.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 14,
+   "v_ffd": 33054.0,
+   "v_ex": 33054.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 15,
+   "v_ffd": 38857.0,
+   "v_ex": 38857.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 16,
+   "v_ffd": 14516.0,
+   "v_ex": 14516.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 17,
+   "v_ffd": 12200.0,
+   "v_ex": 12200.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 18,
+   "v_ffd": 12718.0,
+   "v_ex": 12718.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 19,
+   "v_ffd": 11534.0,
+   "v_ex": 11534.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 20,
+   "v_ffd": 15333.0,
+   "v_ex": 15333.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 21,
+   "v_ffd": 14096.0,
+   "v_ex": 14096.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 22,
+   "v_ffd": 8712.0,
+   "v_ex": 8712.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 23,
+   "v_ffd": 10560.0,
+   "v_ex": 10560.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 24,
+   "v_ffd": 12026.0,
+   "v_ex": 12026.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 25,
+   "v_ffd": 14034.0,
+   "v_ex": 14034.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 26,
+   "v_ffd": 9480.0,
+   "v_ex": 9480.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 27,
+   "v_ffd": 14657.0,
+   "v_ex": 14657.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 28,
+   "v_ffd": 13086.0,
+   "v_ex": 13086.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 44,
+   "agent": 29,
+   "v_ffd": 13344.0,
+   "v_ex": 13344.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 0,
+   "v_ffd": 100006.0,
+   "v_ex": 100006.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 1,
+   "v_ffd": 98385.0,
+   "v_ex": 98385.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 2,
+   "v_ffd": 101550.0,
+   "v_ex": 101550.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 3,
+   "v_ffd": 78458.0,
+   "v_ex": 78458.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 4,
+   "v_ffd": 88497.0,
+   "v_ex": 88497.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 5,
+   "v_ffd": 86109.0,
+   "v_ex": 86109.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 6,
+   "v_ffd": 78477.0,
+   "v_ex": 78477.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 7,
+   "v_ffd": 95175.0,
+   "v_ex": 95175.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 8,
+   "v_ffd": 24012.0,
+   "v_ex": 24012.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 9,
+   "v_ffd": 37437.0,
+   "v_ex": 37437.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 10,
+   "v_ffd": 23261.0,
+   "v_ex": 23261.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 11,
+   "v_ffd": 27692.0,
+   "v_ex": 27692.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 12,
+   "v_ffd": 18430.0,
+   "v_ex": 18430.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 13,
+   "v_ffd": 42450.0,
+   "v_ex": 42450.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 14,
+   "v_ffd": 27402.0,
+   "v_ex": 27402.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 15,
+   "v_ffd": 30630.0,
+   "v_ex": 30630.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 16,
+   "v_ffd": 10694.0,
+   "v_ex": 10694.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 17,
+   "v_ffd": 12160.0,
+   "v_ex": 12160.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 18,
+   "v_ffd": 9144.0,
+   "v_ex": 9144.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 19,
+   "v_ffd": 11108.0,
+   "v_ex": 11108.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 20,
+   "v_ffd": 10896.0,
+   "v_ex": 10896.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 21,
+   "v_ffd": 16011.0,
+   "v_ex": 16011.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 22,
+   "v_ffd": 9340.0,
+   "v_ex": 9340.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 23,
+   "v_ffd": 9226.0,
+   "v_ex": 9226.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 24,
+   "v_ffd": 18331.0,
+   "v_ex": 18331.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 25,
+   "v_ffd": 11798.0,
+   "v_ex": 11798.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 26,
+   "v_ffd": 17923.0,
+   "v_ex": 17923.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 27,
+   "v_ffd": 16749.0,
+   "v_ex": 16749.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 28,
+   "v_ffd": 11980.0,
+   "v_ex": 11980.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 45,
+   "agent": 29,
+   "v_ffd": 8664.0,
+   "v_ex": 8664.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 0,
+   "v_ffd": 70471.0,
+   "v_ex": 70471.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 1,
+   "v_ffd": 73972.0,
+   "v_ex": 73972.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 2,
+   "v_ffd": 94977.0,
+   "v_ex": 94398.0,
+   "gap_pct": 0.6133604525519608,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 3,
+   "v_ffd": 71486.0,
+   "v_ex": 71486.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 4,
+   "v_ffd": 90136.0,
+   "v_ex": 90136.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 5,
+   "v_ffd": 78902.0,
+   "v_ex": 78902.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 6,
+   "v_ffd": 84129.0,
+   "v_ex": 84129.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 7,
+   "v_ffd": 93130.0,
+   "v_ex": 93130.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 8,
+   "v_ffd": 22451.0,
+   "v_ex": 22451.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 9,
+   "v_ffd": 38331.0,
+   "v_ex": 38331.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 10,
+   "v_ffd": 17930.0,
+   "v_ex": 17930.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 11,
+   "v_ffd": 40164.0,
+   "v_ex": 40164.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 12,
+   "v_ffd": 28790.0,
+   "v_ex": 28790.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 13,
+   "v_ffd": 29548.0,
+   "v_ex": 29548.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 14,
+   "v_ffd": 27588.0,
+   "v_ex": 27588.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 15,
+   "v_ffd": 25018.0,
+   "v_ex": 25018.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 16,
+   "v_ffd": 14784.0,
+   "v_ex": 14784.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 17,
+   "v_ffd": 13757.0,
+   "v_ex": 13757.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 18,
+   "v_ffd": 13837.0,
+   "v_ex": 13837.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 19,
+   "v_ffd": 13248.0,
+   "v_ex": 13248.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 20,
+   "v_ffd": 17691.0,
+   "v_ex": 17691.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 21,
+   "v_ffd": 8206.0,
+   "v_ex": 8206.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 22,
+   "v_ffd": 10788.0,
+   "v_ex": 10788.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 23,
+   "v_ffd": 13058.0,
+   "v_ex": 13058.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 24,
+   "v_ffd": 12434.0,
+   "v_ex": 12434.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 25,
+   "v_ffd": 11943.0,
+   "v_ex": 11943.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 26,
+   "v_ffd": 17529.0,
+   "v_ex": 17529.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 27,
+   "v_ffd": 12995.0,
+   "v_ex": 12995.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 28,
+   "v_ffd": 13114.0,
+   "v_ex": 13114.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 46,
+   "agent": 29,
+   "v_ffd": 11362.0,
+   "v_ex": 11362.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 0,
+   "v_ffd": 93288.0,
+   "v_ex": 93288.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 1,
+   "v_ffd": 99736.0,
+   "v_ex": 99736.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 2,
+   "v_ffd": 105931.0,
+   "v_ex": 105931.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 3,
+   "v_ffd": 92157.0,
+   "v_ex": 92157.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 4,
+   "v_ffd": 79834.0,
+   "v_ex": 79198.0,
+   "gap_pct": 0.8030505820854063,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 5,
+   "v_ffd": 82250.0,
+   "v_ex": 82250.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 6,
+   "v_ffd": 85401.0,
+   "v_ex": 85401.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 7,
+   "v_ffd": 94764.0,
+   "v_ex": 94764.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 8,
+   "v_ffd": 23960.0,
+   "v_ex": 23960.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 9,
+   "v_ffd": 37209.0,
+   "v_ex": 37209.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 10,
+   "v_ffd": 17349.0,
+   "v_ex": 17349.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 11,
+   "v_ffd": 30236.0,
+   "v_ex": 30236.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 12,
+   "v_ffd": 35999.0,
+   "v_ex": 35999.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 13,
+   "v_ffd": 35506.0,
+   "v_ex": 35506.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 14,
+   "v_ffd": 27320.0,
+   "v_ex": 27320.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 15,
+   "v_ffd": 40251.0,
+   "v_ex": 40251.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 16,
+   "v_ffd": 9135.0,
+   "v_ex": 9135.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 17,
+   "v_ffd": 13753.0,
+   "v_ex": 13753.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 18,
+   "v_ffd": 13476.0,
+   "v_ex": 13476.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 19,
+   "v_ffd": 13316.0,
+   "v_ex": 13316.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 20,
+   "v_ffd": 7887.0,
+   "v_ex": 7887.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 21,
+   "v_ffd": 9894.0,
+   "v_ex": 9894.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 22,
+   "v_ffd": 15802.0,
+   "v_ex": 15802.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 23,
+   "v_ffd": 17337.0,
+   "v_ex": 17337.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 24,
+   "v_ffd": 15399.0,
+   "v_ex": 15399.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 25,
+   "v_ffd": 12687.0,
+   "v_ex": 12687.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 26,
+   "v_ffd": 14639.0,
+   "v_ex": 14639.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 27,
+   "v_ffd": 14875.0,
+   "v_ex": 14875.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 28,
+   "v_ffd": 10488.0,
+   "v_ex": 10488.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 47,
+   "agent": 29,
+   "v_ffd": 16580.0,
+   "v_ex": 16580.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 0,
+   "v_ffd": 92320.0,
+   "v_ex": 92320.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 1,
+   "v_ffd": 113302.0,
+   "v_ex": 113302.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 2,
+   "v_ffd": 92591.0,
+   "v_ex": 92591.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 3,
+   "v_ffd": 85621.0,
+   "v_ex": 84978.0,
+   "gap_pct": 0.7566664313116336,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 4,
+   "v_ffd": 93629.0,
+   "v_ex": 93629.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 5,
+   "v_ffd": 98774.0,
+   "v_ex": 98774.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 6,
+   "v_ffd": 100766.0,
+   "v_ex": 100766.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 7,
+   "v_ffd": 86521.0,
+   "v_ex": 85951.0,
+   "gap_pct": 0.6631685495224023,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 8,
+   "v_ffd": 25203.0,
+   "v_ex": 25203.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 9,
+   "v_ffd": 37247.0,
+   "v_ex": 37247.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 10,
+   "v_ffd": 26317.0,
+   "v_ex": 26317.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 11,
+   "v_ffd": 41533.0,
+   "v_ex": 41533.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 12,
+   "v_ffd": 31794.0,
+   "v_ex": 31794.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 13,
+   "v_ffd": 30614.0,
+   "v_ex": 30614.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 14,
+   "v_ffd": 19165.0,
+   "v_ex": 19165.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 15,
+   "v_ffd": 46087.0,
+   "v_ex": 46087.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 16,
+   "v_ffd": 13470.0,
+   "v_ex": 13470.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 17,
+   "v_ffd": 11825.0,
+   "v_ex": 11825.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 18,
+   "v_ffd": 10104.0,
+   "v_ex": 10104.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 19,
+   "v_ffd": 12944.0,
+   "v_ex": 12944.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 20,
+   "v_ffd": 12894.0,
+   "v_ex": 12894.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 21,
+   "v_ffd": 13805.0,
+   "v_ex": 13805.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 22,
+   "v_ffd": 16904.0,
+   "v_ex": 16904.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 23,
+   "v_ffd": 12102.0,
+   "v_ex": 12102.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 24,
+   "v_ffd": 10670.0,
+   "v_ex": 10670.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 25,
+   "v_ffd": 12498.0,
+   "v_ex": 12498.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 26,
+   "v_ffd": 15883.0,
+   "v_ex": 15883.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 27,
+   "v_ffd": 17496.0,
+   "v_ex": 17496.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 28,
+   "v_ffd": 15216.0,
+   "v_ex": 15216.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 48,
+   "agent": 29,
+   "v_ffd": 14024.0,
+   "v_ex": 14024.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 0,
+   "v_ffd": 86336.0,
+   "v_ex": 86336.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 1,
+   "v_ffd": 84666.0,
+   "v_ex": 84666.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 2,
+   "v_ffd": 89565.0,
+   "v_ex": 89565.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 3,
+   "v_ffd": 108208.0,
+   "v_ex": 108208.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 4,
+   "v_ffd": 92498.0,
+   "v_ex": 92498.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 5,
+   "v_ffd": 90906.0,
+   "v_ex": 89729.0,
+   "gap_pct": 1.3117275351335689,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 6,
+   "v_ffd": 104578.0,
+   "v_ex": 104578.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 7,
+   "v_ffd": 90068.0,
+   "v_ex": 89425.0,
+   "gap_pct": 0.7190383002516075,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 8,
+   "v_ffd": 19821.0,
+   "v_ex": 19821.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 9,
+   "v_ffd": 32030.0,
+   "v_ex": 32030.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 10,
+   "v_ffd": 30248.0,
+   "v_ex": 30248.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 11,
+   "v_ffd": 42864.0,
+   "v_ex": 42864.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 12,
+   "v_ffd": 20460.0,
+   "v_ex": 20460.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 13,
+   "v_ffd": 45681.0,
+   "v_ex": 45681.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 14,
+   "v_ffd": 20163.0,
+   "v_ex": 20163.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 15,
+   "v_ffd": 36866.0,
+   "v_ex": 36866.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 16,
+   "v_ffd": 14081.0,
+   "v_ex": 14081.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 17,
+   "v_ffd": 10864.0,
+   "v_ex": 10864.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 18,
+   "v_ffd": 10185.0,
+   "v_ex": 10185.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 19,
+   "v_ffd": 11581.0,
+   "v_ex": 11581.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 20,
+   "v_ffd": 10248.0,
+   "v_ex": 10248.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 21,
+   "v_ffd": 9312.0,
+   "v_ex": 9312.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 22,
+   "v_ffd": 8283.0,
+   "v_ex": 8283.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 23,
+   "v_ffd": 15166.0,
+   "v_ex": 15166.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 24,
+   "v_ffd": 17210.0,
+   "v_ex": 17210.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 25,
+   "v_ffd": 7020.0,
+   "v_ex": 7020.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 26,
+   "v_ffd": 14440.0,
+   "v_ex": 14440.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 27,
+   "v_ffd": 11364.0,
+   "v_ex": 11364.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 28,
+   "v_ffd": 11314.0,
+   "v_ex": 11314.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 49,
+   "agent": 29,
+   "v_ffd": 13314.0,
+   "v_ex": 13314.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 0,
+   "v_ffd": 83915.0,
+   "v_ex": 83915.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 1,
+   "v_ffd": 79059.0,
+   "v_ex": 79059.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 2,
+   "v_ffd": 105909.0,
+   "v_ex": 105909.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 3,
+   "v_ffd": 93209.0,
+   "v_ex": 93209.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 4,
+   "v_ffd": 82076.0,
+   "v_ex": 82076.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 5,
+   "v_ffd": 87736.0,
+   "v_ex": 87736.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 6,
+   "v_ffd": 92742.0,
+   "v_ex": 92742.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 7,
+   "v_ffd": 84777.0,
+   "v_ex": 84777.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 8,
+   "v_ffd": 19065.0,
+   "v_ex": 19065.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 9,
+   "v_ffd": 39325.0,
+   "v_ex": 39325.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 10,
+   "v_ffd": 30681.0,
+   "v_ex": 30681.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 11,
+   "v_ffd": 34334.0,
+   "v_ex": 34334.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 12,
+   "v_ffd": 26550.0,
+   "v_ex": 26550.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 13,
+   "v_ffd": 38258.0,
+   "v_ex": 38258.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 14,
+   "v_ffd": 21824.0,
+   "v_ex": 21824.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 15,
+   "v_ffd": 43471.0,
+   "v_ex": 43471.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 16,
+   "v_ffd": 16302.0,
+   "v_ex": 16302.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 17,
+   "v_ffd": 10650.0,
+   "v_ex": 10650.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 18,
+   "v_ffd": 15271.0,
+   "v_ex": 15271.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 19,
+   "v_ffd": 9969.0,
+   "v_ex": 9969.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 20,
+   "v_ffd": 11434.0,
+   "v_ex": 11434.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 21,
+   "v_ffd": 9381.0,
+   "v_ex": 9381.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 22,
+   "v_ffd": 12600.0,
+   "v_ex": 12600.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 23,
+   "v_ffd": 11877.0,
+   "v_ex": 11877.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 24,
+   "v_ffd": 11084.0,
+   "v_ex": 11084.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 25,
+   "v_ffd": 8628.0,
+   "v_ex": 8628.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 26,
+   "v_ffd": 19526.0,
+   "v_ex": 19526.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 27,
+   "v_ffd": 11644.0,
+   "v_ex": 11644.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 28,
+   "v_ffd": 11074.0,
+   "v_ex": 11074.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 50,
+   "agent": 29,
+   "v_ffd": 12342.0,
+   "v_ex": 12342.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 0,
+   "v_ffd": 110581.0,
+   "v_ex": 110581.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 1,
+   "v_ffd": 92381.0,
+   "v_ex": 91764.0,
+   "gap_pct": 0.6723769670023103,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 2,
+   "v_ffd": 86480.0,
+   "v_ex": 86480.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 3,
+   "v_ffd": 79219.0,
+   "v_ex": 79219.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 4,
+   "v_ffd": 86780.0,
+   "v_ex": 86780.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 5,
+   "v_ffd": 80445.0,
+   "v_ex": 79855.0,
+   "gap_pct": 0.738839145952038,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 6,
+   "v_ffd": 99334.0,
+   "v_ex": 99334.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 7,
+   "v_ffd": 75534.0,
+   "v_ex": 75534.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 6
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 8,
+   "v_ffd": 18367.0,
+   "v_ex": 18367.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 9,
+   "v_ffd": 36462.0,
+   "v_ex": 36462.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 10,
+   "v_ffd": 21628.0,
+   "v_ex": 21628.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 11,
+   "v_ffd": 28388.0,
+   "v_ex": 28388.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 12,
+   "v_ffd": 25999.0,
+   "v_ex": 25999.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 13,
+   "v_ffd": 30020.0,
+   "v_ex": 30020.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 14,
+   "v_ffd": 23580.0,
+   "v_ex": 23580.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 15,
+   "v_ffd": 39109.0,
+   "v_ex": 39109.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 3
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 16,
+   "v_ffd": 9579.0,
+   "v_ex": 9579.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 17,
+   "v_ffd": 14567.0,
+   "v_ex": 14567.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 18,
+   "v_ffd": 14905.0,
+   "v_ex": 14905.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 19,
+   "v_ffd": 10416.0,
+   "v_ex": 10416.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 20,
+   "v_ffd": 12893.0,
+   "v_ex": 12893.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 21,
+   "v_ffd": 10675.0,
+   "v_ex": 10675.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 22,
+   "v_ffd": 8945.0,
+   "v_ex": 8945.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 23,
+   "v_ffd": 15106.0,
+   "v_ex": 15106.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 24,
+   "v_ffd": 11262.0,
+   "v_ex": 11262.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 25,
+   "v_ffd": 15130.0,
+   "v_ex": 15130.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 26,
+   "v_ffd": 12591.0,
+   "v_ex": 12591.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 27,
+   "v_ffd": 11885.0,
+   "v_ex": 11885.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 28,
+   "v_ffd": 12758.0,
+   "v_ex": 12758.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  },
+  {
+   "struct": "Concentrated (25/25/50)",
+   "seed": 51,
+   "agent": 29,
+   "v_ffd": 17880.0,
+   "v_ex": 17880.0,
+   "gap_pct": 0.0,
+   "shares_lane": true,
+   "n_lanes": 2
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the reproduction package and the accompanying AAAI-27 paper when using this code or its results."
+type: software
+title: "Keeping the Core: Reproduction Package"
+authors:
+  - family-names: Cheng
+    given-names: Shih-Fen
+  - family-names: Tan
+    given-names: Pang-Jin
+repository-code: "https://github.com/sfcheng-research/aaai-2027-reproduction"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Keeping the Core: Dynamic Fair and Stable Cost Sharing for Freight Forwarding"
+  authors:
+    - family-names: Cheng
+      given-names: Shih-Fen
+    - family-names: Tan
+      given-names: Pang-Jin
+  year: 2027
+  conference:
+    name: "AAAI-27"
